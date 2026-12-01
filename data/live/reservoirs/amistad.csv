@@ -20,7 +20,7 @@
 #     for more detailed explanations see http://waterdatafortexas.org/reservoirs/glossary
 # 
 # Estimated daily average data for Amistad Reservoir
-#     generated: 2026-11-29T21:58:21.831719 UTC
+#     generated: 2026-12-01T05:07:17.313537 UTC
 #     url: http://www.waterdatafortexas.org/reservoirs/individual/amistad.csv
 # 
 # Footnote:
@@ -21405,4 +21405,5 @@ date,water_level,surface_area,reservoir_storage,conservation_storage,percent_ful
 2026-11-26,1070.49,28723.03,1118936,973240,53.7,1813408,0
 2026-11-27,1070.54,28752.93,1120266,974397,53.7,1813408,0
 2026-11-28,1070.59,28786.05,1121753,975690,53.8,1813408,0
-2026-11-29,1070.65,28825.59,1123521,977228,53.9,1813408,0
+2026-11-29,1070.65,28826.40,1123556,977259,53.9,1813408,0
+2026-11-30,1070.66,28830.86,1123769,977444,53.9,1813408,0
