@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-01T05:18:38+00:00",
+  "refreshed_at": "2026-12-02T12:46:28+00:00",
   "sources": {
     "drought_monitor": {
       "updates": "weekly",
@@ -10,12 +10,12 @@
     "el_nino_index": {
       "updates": "monthly",
       "newest": "ASO 2026",
-      "changed": false,
+      "changed": true,
       "ok": true
     },
     "reservoirs": {
       "updates": "daily",
-      "newest": "2026-11-30",
+      "newest": "2026-12-02",
       "changed": true,
       "ok": true
     },
@@ -26,6 +26,6 @@
       "ok": true
     }
   },
-  "forecast_inputs_changed": false,
+  "forecast_inputs_changed": true,
   "outputs_rebuilt": true
 }
