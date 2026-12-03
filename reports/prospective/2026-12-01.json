@@ -1,0 +1,4400 @@
+{
+ "header": "A forecast log, written before the truth was known. NOTHING HERE IS SCORED YET: each forecast can be scored only after the date in its 'answer_known_after' field. This file is never rewritten.",
+ "issue_date": "2026-12-01",
+ "logged_at": "2026-12-03T16:59:47+00:00",
+ "model_version": {
+  "name": "version 1 (random forests; settings, inputs and thresholds as frozen)",
+  "note": "The live forests are retrained each week on every Rio Grande row whose answer is known; the settings, inputs and alarm thresholds do not change.",
+  "frozen_results_code_commit": "35396bd52359c461be9a770acb02dc19b8b1547e",
+  "frozen_score_through": "2026-11-10"
+ },
+ "manifest_sha256": "f353768186ac5af41c19a0be285fa209498745e3ae8369e8f434e90042689221",
+ "drought_file_sha256": "e1bb245780cb20d13d1943bc6e8db4f260a3a2daa89b7a88ff82d59ed67c6523",
+ "forecasts": [
+  {
+   "horizon_weeks": 4,
+   "column": "p_model",
+   "kind": "probability",
+   "question": "Will the county reach D2 or worse in any of the next 4 weeks?",
+   "alarm_threshold": 0.36,
+   "answer_known_after": "2026-12-29"
+  },
+  {
+   "horizon_weeks": 26,
+   "column": "p_season",
+   "kind": "probability",
+   "question": "Will the next 26 weeks hold 8 or more weeks in a row at D2 or worse?",
+   "alarm_threshold": 0.25,
+   "answer_known_after": "2027-06-01"
+  },
+  {
+   "horizon_weeks": 52,
+   "column": "weeks_model",
+   "kind": "number of weeks",
+   "question": "How many of the next 52 weeks will be at D2 or worse?",
+   "answer_known_after": "2027-11-30"
+  }
+ ],
+ "counties": [
+  {
+   "fips": "04012",
+   "county": "La Paz",
+   "state": "Arizona",
+   "river": "Colorado",
+   "cls": 0,
+   "p_model": 0.0122,
+   "p_season": 0.0976,
+   "weeks_model": 7.93
+  },
+  {
+   "fips": "04015",
+   "county": "Mohave",
+   "state": "Arizona",
+   "river": "Colorado",
+   "cls": 0,
+   "p_model": 0.013,
+   "p_season": 0.0962,
+   "weeks_model": 8.75
+  },
+  {
+   "fips": "04027",
+   "county": "Yuma",
+   "state": "Arizona",
+   "river": "Colorado",
+   "cls": 1,
+   "p_model": 0.054,
+   "p_season": 0.227,
+   "weeks_model": 12.58
+  },
+  {
+   "fips": "05001",
+   "county": "Arkansas",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 1.0,
+   "p_season": 0.9205,
+   "weeks_model": 36.01
+  },
+  {
+   "fips": "05017",
+   "county": "Chicot",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9998,
+   "p_season": 0.9378,
+   "weeks_model": 33.86
+  },
+  {
+   "fips": "05035",
+   "county": "Crittenden",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9973,
+   "p_season": 0.8325,
+   "weeks_model": 32.92
+  },
+  {
+   "fips": "05041",
+   "county": "Desha",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9999,
+   "p_season": 0.9375,
+   "weeks_model": 35.3
+  },
+  {
+   "fips": "05077",
+   "county": "Lee",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9997,
+   "p_season": 0.8972,
+   "weeks_model": 35.14
+  },
+  {
+   "fips": "05079",
+   "county": "Lincoln",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9999,
+   "p_season": 0.9193,
+   "weeks_model": 36.93
+  },
+  {
+   "fips": "05093",
+   "county": "Mississippi",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9941,
+   "p_season": 0.5926,
+   "weeks_model": 29.46
+  },
+  {
+   "fips": "05095",
+   "county": "Monroe",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9999,
+   "p_season": 0.9175,
+   "weeks_model": 36.45
+  },
+  {
+   "fips": "05107",
+   "county": "Phillips",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9999,
+   "p_season": 0.913,
+   "weeks_model": 35.79
+  },
+  {
+   "fips": "05111",
+   "county": "Poinsett",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9997,
+   "p_season": 0.8963,
+   "weeks_model": 31.64
+  },
+  {
+   "fips": "05123",
+   "county": "St. Francis",
+   "state": "Arkansas",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9998,
+   "p_season": 0.892,
+   "weeks_model": 32.26
+  },
+  {
+   "fips": "06025",
+   "county": "Imperial",
+   "state": "California",
+   "river": "Colorado",
+   "cls": 0,
+   "p_model": 0.0037,
+   "p_season": 0.0602,
+   "weeks_model": 7.27
+  },
+  {
+   "fips": "08003",
+   "county": "Alamosa",
+   "state": "Colorado",
+   "river": "Rio Grande",
+   "cls": 2,
+   "p_model": 0.0546,
+   "p_season": 0.3159,
+   "weeks_model": 15.77
+  },
+  {
+   "fips": "08021",
+   "county": "Conejos",
+   "state": "Colorado",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0227,
+   "p_season": 0.1767,
+   "weeks_model": 13.44
+  },
+  {
+   "fips": "08023",
+   "county": "Costilla",
+   "state": "Colorado",
+   "river": "Rio Grande",
+   "cls": 2,
+   "p_model": 0.0533,
+   "p_season": 0.2734,
+   "weeks_model": 15.4
+  },
+  {
+   "fips": "08037",
+   "county": "Eagle",
+   "state": "Colorado",
+   "river": "Colorado",
+   "cls": 5,
+   "p_model": 1.0,
+   "p_season": 0.9013,
+   "weeks_model": 34.5
+  },
+  {
+   "fips": "08045",
+   "county": "Garfield",
+   "state": "Colorado",
+   "river": "Colorado",
+   "cls": 4,
+   "p_model": 0.992,
+   "p_season": 0.7326,
+   "weeks_model": 32.97
+  },
+  {
+   "fips": "08047",
+   "county": "Gilpin",
+   "state": "Colorado",
+   "river": "Colorado",
+   "cls": 5,
+   "p_model": 0.9998,
+   "p_season": 0.8904,
+   "weeks_model": 36.41
+  },
+  {
+   "fips": "08049",
+   "county": "Grand",
+   "state": "Colorado",
+   "river": "Colorado",
+   "cls": 5,
+   "p_model": 1.0,
+   "p_season": 0.9064,
+   "weeks_model": 36.19
+  },
+  {
+   "fips": "08053",
+   "county": "Hinsdale",
+   "state": "Colorado",
+   "river": "Rio Grande",
+   "cls": 1,
+   "p_model": 0.0215,
+   "p_season": 0.1782,
+   "weeks_model": 13.13
+  },
+  {
+   "fips": "08069",
+   "county": "Larimer",
+   "state": "Colorado",
+   "river": "Colorado",
+   "cls": 4,
+   "p_model": 0.9964,
+   "p_season": 0.8722,
+   "weeks_model": 35.81
+  },
+  {
+   "fips": "08077",
+   "county": "Mesa",
+   "state": "Colorado",
+   "river": "Colorado",
+   "cls": 1,
+   "p_model": 0.0326,
+   "p_season": 0.2686,
+   "weeks_model": 14.01
+  },
+  {
+   "fips": "08079",
+   "county": "Mineral",
+   "state": "Colorado",
+   "river": "Rio Grande",
+   "cls": 1,
+   "p_model": 0.0238,
+   "p_season": 0.2239,
+   "weeks_model": 13.62
+  },
+  {
+   "fips": "08105",
+   "county": "Rio Grande",
+   "state": "Colorado",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0261,
+   "p_season": 0.2111,
+   "weeks_model": 13.77
+  },
+  {
+   "fips": "08109",
+   "county": "Saguache",
+   "state": "Colorado",
+   "river": "Rio Grande",
+   "cls": 3,
+   "p_model": 0.9073,
+   "p_season": 0.6111,
+   "weeks_model": 27.72
+  },
+  {
+   "fips": "08111",
+   "county": "San Juan",
+   "state": "Colorado",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.021,
+   "p_season": 0.1622,
+   "weeks_model": 11.73
+  },
+  {
+   "fips": "17001",
+   "county": "Adams",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.3323,
+   "p_season": 0.5124,
+   "weeks_model": 24.9
+  },
+  {
+   "fips": "17003",
+   "county": "Alexander",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1557,
+   "p_season": 0.3964,
+   "weeks_model": 21.1
+  },
+  {
+   "fips": "17013",
+   "county": "Calhoun",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9227,
+   "p_season": 0.7124,
+   "weeks_model": 34.95
+  },
+  {
+   "fips": "17015",
+   "county": "Carroll",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0061,
+   "p_season": 0.0844,
+   "weeks_model": 10.9
+  },
+  {
+   "fips": "17047",
+   "county": "Edwards",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 3,
+   "p_model": 0.8783,
+   "p_season": 0.5756,
+   "weeks_model": 29.4
+  },
+  {
+   "fips": "17059",
+   "county": "Gallatin",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0925,
+   "p_season": 0.3146,
+   "weeks_model": 17.71
+  },
+  {
+   "fips": "17061",
+   "county": "Greene",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9123,
+   "p_season": 0.7178,
+   "weeks_model": 33.69
+  },
+  {
+   "fips": "17065",
+   "county": "Hamilton",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 3,
+   "p_model": 0.8911,
+   "p_season": 0.5717,
+   "weeks_model": 28.37
+  },
+  {
+   "fips": "17067",
+   "county": "Hancock",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.1677,
+   "p_season": 0.3524,
+   "weeks_model": 19.05
+  },
+  {
+   "fips": "17069",
+   "county": "Hardin",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.075,
+   "p_season": 0.2849,
+   "weeks_model": 16.69
+  },
+  {
+   "fips": "17071",
+   "county": "Henderson",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0246,
+   "p_season": 0.2252,
+   "weeks_model": 14.87
+  },
+  {
+   "fips": "17073",
+   "county": "Henry",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.01,
+   "p_season": 0.0981,
+   "weeks_model": 11.24
+  },
+  {
+   "fips": "17077",
+   "county": "Jackson",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1917,
+   "p_season": 0.3976,
+   "weeks_model": 22.48
+  },
+  {
+   "fips": "17083",
+   "county": "Jersey",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.4435,
+   "p_season": 0.5884,
+   "weeks_model": 26.76
+  },
+  {
+   "fips": "17085",
+   "county": "Jo Daviess",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0229,
+   "p_season": 0.0997,
+   "weeks_model": 10.94
+  },
+  {
+   "fips": "17087",
+   "county": "Johnson",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 2,
+   "p_model": 0.1552,
+   "p_season": 0.3309,
+   "weeks_model": 16.17
+  },
+  {
+   "fips": "17109",
+   "county": "McDonough",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.1724,
+   "p_season": 0.3548,
+   "weeks_model": 19.38
+  },
+  {
+   "fips": "17117",
+   "county": "Macoupin",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.4798,
+   "p_season": 0.5837,
+   "weeks_model": 29.41
+  },
+  {
+   "fips": "17119",
+   "county": "Madison",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.4519,
+   "p_season": 0.5729,
+   "weeks_model": 28.62
+  },
+  {
+   "fips": "17127",
+   "county": "Massac",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0928,
+   "p_season": 0.2824,
+   "weeks_model": 16.5
+  },
+  {
+   "fips": "17131",
+   "county": "Mercer",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0067,
+   "p_season": 0.1407,
+   "weeks_model": 14.37
+  },
+  {
+   "fips": "17133",
+   "county": "Monroe",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.3466,
+   "p_season": 0.4802,
+   "weeks_model": 23.65
+  },
+  {
+   "fips": "17145",
+   "county": "Perry",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1984,
+   "p_season": 0.4237,
+   "weeks_model": 23.58
+  },
+  {
+   "fips": "17149",
+   "county": "Pike",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.897,
+   "p_season": 0.6567,
+   "weeks_model": 33.41
+  },
+  {
+   "fips": "17151",
+   "county": "Pope",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0902,
+   "p_season": 0.2618,
+   "weeks_model": 16.6
+  },
+  {
+   "fips": "17153",
+   "county": "Pulaski",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.1078,
+   "p_season": 0.3094,
+   "weeks_model": 16.74
+  },
+  {
+   "fips": "17157",
+   "county": "Randolph",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.2078,
+   "p_season": 0.4192,
+   "weeks_model": 23.32
+  },
+  {
+   "fips": "17161",
+   "county": "Rock Island",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0047,
+   "p_season": 0.1366,
+   "weeks_model": 13.58
+  },
+  {
+   "fips": "17163",
+   "county": "St. Clair",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.3494,
+   "p_season": 0.5032,
+   "weeks_model": 24.73
+  },
+  {
+   "fips": "17165",
+   "county": "Saline",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 2,
+   "p_model": 0.2123,
+   "p_season": 0.3725,
+   "weeks_model": 20.91
+  },
+  {
+   "fips": "17171",
+   "county": "Scott",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9132,
+   "p_season": 0.7143,
+   "weeks_model": 33.96
+  },
+  {
+   "fips": "17181",
+   "county": "Union",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1561,
+   "p_season": 0.3847,
+   "weeks_model": 19.11
+  },
+  {
+   "fips": "17187",
+   "county": "Warren",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0395,
+   "p_season": 0.2082,
+   "weeks_model": 14.65
+  },
+  {
+   "fips": "17193",
+   "county": "White",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 2,
+   "p_model": 0.203,
+   "p_season": 0.3704,
+   "weeks_model": 19.77
+  },
+  {
+   "fips": "17195",
+   "county": "Whiteside",
+   "state": "Illinois",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0067,
+   "p_season": 0.0983,
+   "weeks_model": 11.81
+  },
+  {
+   "fips": "17199",
+   "county": "Williamson",
+   "state": "Illinois",
+   "river": "Ohio",
+   "cls": 2,
+   "p_model": 0.1887,
+   "p_season": 0.3452,
+   "weeks_model": 21.63
+  },
+  {
+   "fips": "18019",
+   "county": "Clark",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0043,
+   "p_season": 0.0218,
+   "weeks_model": 11.03
+  },
+  {
+   "fips": "18025",
+   "county": "Crawford",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.023,
+   "p_season": 0.1255,
+   "weeks_model": 11.87
+  },
+  {
+   "fips": "18029",
+   "county": "Dearborn",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0141,
+   "p_season": 0.046,
+   "weeks_model": 11.24
+  },
+  {
+   "fips": "18037",
+   "county": "Dubois",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.1019,
+   "p_season": 0.3072,
+   "weeks_model": 17.52
+  },
+  {
+   "fips": "18043",
+   "county": "Floyd",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0097,
+   "p_season": 0.0252,
+   "weeks_model": 10.8
+  },
+  {
+   "fips": "18047",
+   "county": "Franklin",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0063,
+   "p_season": 0.0371,
+   "weeks_model": 12.16
+  },
+  {
+   "fips": "18051",
+   "county": "Gibson",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 2,
+   "p_model": 0.1545,
+   "p_season": 0.4063,
+   "weeks_model": 20.15
+  },
+  {
+   "fips": "18061",
+   "county": "Harrison",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0155,
+   "p_season": 0.0401,
+   "weeks_model": 10.9
+  },
+  {
+   "fips": "18077",
+   "county": "Jefferson",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0101,
+   "p_season": 0.0456,
+   "weeks_model": 11.06
+  },
+  {
+   "fips": "18079",
+   "county": "Jennings",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0125,
+   "p_season": 0.0456,
+   "weeks_model": 11.64
+  },
+  {
+   "fips": "18115",
+   "county": "Ohio",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0515,
+   "p_season": 0.1401,
+   "weeks_model": 14.23
+  },
+  {
+   "fips": "18117",
+   "county": "Orange",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0301,
+   "p_season": 0.1759,
+   "weeks_model": 13.84
+  },
+  {
+   "fips": "18123",
+   "county": "Perry",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0234,
+   "p_season": 0.1145,
+   "weeks_model": 12.05
+  },
+  {
+   "fips": "18129",
+   "county": "Posey",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 2,
+   "p_model": 0.1537,
+   "p_season": 0.3951,
+   "weeks_model": 20.21
+  },
+  {
+   "fips": "18137",
+   "county": "Ripley",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0134,
+   "p_season": 0.0464,
+   "weeks_model": 11.62
+  },
+  {
+   "fips": "18143",
+   "county": "Scott",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0126,
+   "p_season": 0.0474,
+   "weeks_model": 11.64
+  },
+  {
+   "fips": "18147",
+   "county": "Spencer",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0229,
+   "p_season": 0.1574,
+   "weeks_model": 12.71
+  },
+  {
+   "fips": "18155",
+   "county": "Switzerland",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0515,
+   "p_season": 0.1401,
+   "weeks_model": 14.23
+  },
+  {
+   "fips": "18163",
+   "county": "Vanderburgh",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0786,
+   "p_season": 0.2976,
+   "weeks_model": 18.93
+  },
+  {
+   "fips": "18173",
+   "county": "Warrick",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0785,
+   "p_season": 0.2763,
+   "weeks_model": 17.38
+  },
+  {
+   "fips": "18175",
+   "county": "Washington",
+   "state": "Indiana",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.016,
+   "p_season": 0.0928,
+   "weeks_model": 11.62
+  },
+  {
+   "fips": "19005",
+   "county": "Allamakee",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0005,
+   "p_season": 0.0921,
+   "weeks_model": 10.17
+  },
+  {
+   "fips": "19031",
+   "county": "Cedar",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0035,
+   "p_season": 0.1084,
+   "weeks_model": 13.53
+  },
+  {
+   "fips": "19043",
+   "county": "Clayton",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0036,
+   "p_season": 0.103,
+   "weeks_model": 13.28
+  },
+  {
+   "fips": "19045",
+   "county": "Clinton",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0042,
+   "p_season": 0.1366,
+   "weeks_model": 13.4
+  },
+  {
+   "fips": "19055",
+   "county": "Delaware",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0002,
+   "p_season": 0.0645,
+   "weeks_model": 11.08
+  },
+  {
+   "fips": "19057",
+   "county": "Des Moines",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0198,
+   "p_season": 0.2207,
+   "weeks_model": 16.73
+  },
+  {
+   "fips": "19061",
+   "county": "Dubuque",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0029,
+   "p_season": 0.1055,
+   "weeks_model": 13.68
+  },
+  {
+   "fips": "19071",
+   "county": "Fremont",
+   "state": "Iowa",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0427,
+   "weeks_model": 9.43
+  },
+  {
+   "fips": "19085",
+   "county": "Harrison",
+   "state": "Iowa",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0013,
+   "p_season": 0.0247,
+   "weeks_model": 5.18
+  },
+  {
+   "fips": "19087",
+   "county": "Henry",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.009,
+   "p_season": 0.0954,
+   "weeks_model": 11.79
+  },
+  {
+   "fips": "19097",
+   "county": "Jackson",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0023,
+   "p_season": 0.0969,
+   "weeks_model": 13.66
+  },
+  {
+   "fips": "19103",
+   "county": "Johnson",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0021,
+   "p_season": 0.1013,
+   "weeks_model": 12.53
+  },
+  {
+   "fips": "19111",
+   "county": "Lee",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0376,
+   "p_season": 0.2605,
+   "weeks_model": 14.5
+  },
+  {
+   "fips": "19115",
+   "county": "Louisa",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0061,
+   "p_season": 0.1244,
+   "weeks_model": 14.33
+  },
+  {
+   "fips": "19129",
+   "county": "Mills",
+   "state": "Iowa",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0552,
+   "weeks_model": 9.6
+  },
+  {
+   "fips": "19133",
+   "county": "Monona",
+   "state": "Iowa",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0005,
+   "p_season": 0.0323,
+   "weeks_model": 5.88
+  },
+  {
+   "fips": "19139",
+   "county": "Muscatine",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0052,
+   "p_season": 0.1189,
+   "weeks_model": 14.33
+  },
+  {
+   "fips": "19145",
+   "county": "Page",
+   "state": "Iowa",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0459,
+   "weeks_model": 10.1
+  },
+  {
+   "fips": "19149",
+   "county": "Plymouth",
+   "state": "Iowa",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.002,
+   "p_season": 0.0633,
+   "weeks_model": 6.03
+  },
+  {
+   "fips": "19155",
+   "county": "Pottawattamie",
+   "state": "Iowa",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0252,
+   "weeks_model": 4.92
+  },
+  {
+   "fips": "19163",
+   "county": "Scott",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0039,
+   "p_season": 0.1372,
+   "weeks_model": 14.34
+  },
+  {
+   "fips": "19177",
+   "county": "Van Buren",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0085,
+   "p_season": 0.1545,
+   "weeks_model": 11.74
+  },
+  {
+   "fips": "19191",
+   "county": "Winneshiek",
+   "state": "Iowa",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0009,
+   "p_season": 0.0985,
+   "weeks_model": 10.58
+  },
+  {
+   "fips": "19193",
+   "county": "Woodbury",
+   "state": "Iowa",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0006,
+   "p_season": 0.0374,
+   "weeks_model": 4.59
+  },
+  {
+   "fips": "20005",
+   "county": "Atchison",
+   "state": "Kansas",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0013,
+   "p_season": 0.0327,
+   "weeks_model": 10.47
+  },
+  {
+   "fips": "20013",
+   "county": "Brown",
+   "state": "Kansas",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0002,
+   "p_season": 0.0334,
+   "weeks_model": 10.21
+  },
+  {
+   "fips": "20043",
+   "county": "Doniphan",
+   "state": "Kansas",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0013,
+   "p_season": 0.0327,
+   "weeks_model": 9.17
+  },
+  {
+   "fips": "20087",
+   "county": "Jefferson",
+   "state": "Kansas",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.001,
+   "p_season": 0.0284,
+   "weeks_model": 9.38
+  },
+  {
+   "fips": "20091",
+   "county": "Johnson",
+   "state": "Kansas",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0038,
+   "p_season": 0.1546,
+   "weeks_model": 9.93
+  },
+  {
+   "fips": "20103",
+   "county": "Leavenworth",
+   "state": "Kansas",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0037,
+   "p_season": 0.0357,
+   "weeks_model": 9.19
+  },
+  {
+   "fips": "20209",
+   "county": "Wyandotte",
+   "state": "Kansas",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0036,
+   "p_season": 0.1055,
+   "weeks_model": 9.55
+  },
+  {
+   "fips": "21007",
+   "county": "Ballard",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0499,
+   "p_season": 0.2849,
+   "weeks_model": 13.94
+  },
+  {
+   "fips": "21015",
+   "county": "Boone",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.049,
+   "p_season": 0.1405,
+   "weeks_model": 14.36
+  },
+  {
+   "fips": "21019",
+   "county": "Boyd",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0007,
+   "p_season": 0.0453,
+   "weeks_model": 10.26
+  },
+  {
+   "fips": "21023",
+   "county": "Bracken",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0062,
+   "p_season": 0.037,
+   "weeks_model": 11.99
+  },
+  {
+   "fips": "21027",
+   "county": "Breckinridge",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0748,
+   "p_season": 0.2095,
+   "weeks_model": 13.12
+  },
+  {
+   "fips": "21029",
+   "county": "Bullitt",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0093,
+   "p_season": 0.0336,
+   "weeks_model": 9.21
+  },
+  {
+   "fips": "21033",
+   "county": "Caldwell",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0861,
+   "p_season": 0.2682,
+   "weeks_model": 17.79
+  },
+  {
+   "fips": "21037",
+   "county": "Campbell",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.049,
+   "p_season": 0.1405,
+   "weeks_model": 14.15
+  },
+  {
+   "fips": "21039",
+   "county": "Carlisle",
+   "state": "Kentucky",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0467,
+   "p_season": 0.2712,
+   "weeks_model": 14.29
+  },
+  {
+   "fips": "21041",
+   "county": "Carroll",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0515,
+   "p_season": 0.1401,
+   "weeks_model": 14.05
+  },
+  {
+   "fips": "21043",
+   "county": "Carter",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.001,
+   "p_season": 0.0361,
+   "weeks_model": 10.0
+  },
+  {
+   "fips": "21055",
+   "county": "Crittenden",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.1115,
+   "p_season": 0.2748,
+   "weeks_model": 17.17
+  },
+  {
+   "fips": "21059",
+   "county": "Daviess",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.081,
+   "p_season": 0.2597,
+   "weeks_model": 14.82
+  },
+  {
+   "fips": "21069",
+   "county": "Fleming",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0011,
+   "p_season": 0.036,
+   "weeks_model": 9.06
+  },
+  {
+   "fips": "21075",
+   "county": "Fulton",
+   "state": "Kentucky",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.055,
+   "p_season": 0.2951,
+   "weeks_model": 14.97
+  },
+  {
+   "fips": "21077",
+   "county": "Gallatin",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.051,
+   "p_season": 0.1405,
+   "weeks_model": 14.36
+  },
+  {
+   "fips": "21081",
+   "county": "Grant",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.051,
+   "p_season": 0.1405,
+   "weeks_model": 14.33
+  },
+  {
+   "fips": "21089",
+   "county": "Greenup",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.002,
+   "p_season": 0.0325,
+   "weeks_model": 10.51
+  },
+  {
+   "fips": "21091",
+   "county": "Hancock",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0933,
+   "p_season": 0.2359,
+   "weeks_model": 15.19
+  },
+  {
+   "fips": "21093",
+   "county": "Hardin",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0154,
+   "p_season": 0.1237,
+   "weeks_model": 8.8
+  },
+  {
+   "fips": "21097",
+   "county": "Harrison",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0075,
+   "p_season": 0.0383,
+   "weeks_model": 9.98
+  },
+  {
+   "fips": "21101",
+   "county": "Henderson",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0769,
+   "p_season": 0.2852,
+   "weeks_model": 17.2
+  },
+  {
+   "fips": "21103",
+   "county": "Henry",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0147,
+   "p_season": 0.0466,
+   "weeks_model": 11.68
+  },
+  {
+   "fips": "21105",
+   "county": "Hickman",
+   "state": "Kentucky",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0423,
+   "p_season": 0.258,
+   "weeks_model": 14.7
+  },
+  {
+   "fips": "21111",
+   "county": "Jefferson",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0096,
+   "p_season": 0.0407,
+   "weeks_model": 11.02
+  },
+  {
+   "fips": "21117",
+   "county": "Kenton",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.049,
+   "p_season": 0.1405,
+   "weeks_model": 14.33
+  },
+  {
+   "fips": "21127",
+   "county": "Lawrence",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0006,
+   "p_season": 0.0444,
+   "weeks_model": 9.3
+  },
+  {
+   "fips": "21135",
+   "county": "Lewis",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0021,
+   "p_season": 0.0326,
+   "weeks_model": 10.19
+  },
+  {
+   "fips": "21139",
+   "county": "Livingston",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0355,
+   "p_season": 0.2246,
+   "weeks_model": 13.21
+  },
+  {
+   "fips": "21143",
+   "county": "Lyon",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0346,
+   "p_season": 0.2013,
+   "weeks_model": 13.22
+  },
+  {
+   "fips": "21145",
+   "county": "McCracken",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0467,
+   "p_season": 0.2677,
+   "weeks_model": 13.38
+  },
+  {
+   "fips": "21149",
+   "county": "McLean",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0886,
+   "p_season": 0.2618,
+   "weeks_model": 17.23
+  },
+  {
+   "fips": "21157",
+   "county": "Marshall",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0376,
+   "p_season": 0.244,
+   "weeks_model": 13.38
+  },
+  {
+   "fips": "21161",
+   "county": "Mason",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0024,
+   "p_season": 0.0485,
+   "weeks_model": 12.14
+  },
+  {
+   "fips": "21163",
+   "county": "Meade",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0204,
+   "p_season": 0.0865,
+   "weeks_model": 9.41
+  },
+  {
+   "fips": "21179",
+   "county": "Nelson",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0714,
+   "p_season": 0.2032,
+   "weeks_model": 13.14
+  },
+  {
+   "fips": "21181",
+   "county": "Nicholas",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0061,
+   "p_season": 0.0296,
+   "weeks_model": 9.44
+  },
+  {
+   "fips": "21183",
+   "county": "Ohio",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0815,
+   "p_season": 0.2334,
+   "weeks_model": 15.0
+  },
+  {
+   "fips": "21185",
+   "county": "Oldham",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0055,
+   "p_season": 0.03,
+   "weeks_model": 11.31
+  },
+  {
+   "fips": "21187",
+   "county": "Owen",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0576,
+   "p_season": 0.1405,
+   "weeks_model": 14.71
+  },
+  {
+   "fips": "21191",
+   "county": "Pendleton",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0576,
+   "p_season": 0.1405,
+   "weeks_model": 14.5
+  },
+  {
+   "fips": "21201",
+   "county": "Robertson",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.004,
+   "p_season": 0.0429,
+   "weeks_model": 12.12
+  },
+  {
+   "fips": "21205",
+   "county": "Rowan",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0008,
+   "p_season": 0.0321,
+   "weeks_model": 8.78
+  },
+  {
+   "fips": "21211",
+   "county": "Shelby",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0062,
+   "p_season": 0.03,
+   "weeks_model": 11.92
+  },
+  {
+   "fips": "21215",
+   "county": "Spencer",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0101,
+   "p_season": 0.039,
+   "weeks_model": 9.89
+  },
+  {
+   "fips": "21223",
+   "county": "Trimble",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0121,
+   "p_season": 0.0464,
+   "weeks_model": 11.04
+  },
+  {
+   "fips": "21225",
+   "county": "Union",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0806,
+   "p_season": 0.3134,
+   "weeks_model": 16.67
+  },
+  {
+   "fips": "21233",
+   "county": "Webster",
+   "state": "Kentucky",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0852,
+   "p_season": 0.246,
+   "weeks_model": 16.05
+  },
+  {
+   "fips": "22005",
+   "county": "Ascension",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9936,
+   "p_season": 0.74,
+   "weeks_model": 37.58
+  },
+  {
+   "fips": "22007",
+   "county": "Assumption",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9787,
+   "p_season": 0.7102,
+   "weeks_model": 36.44
+  },
+  {
+   "fips": "22009",
+   "county": "Avoyelles",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9972,
+   "p_season": 0.8289,
+   "weeks_model": 36.46
+  },
+  {
+   "fips": "22025",
+   "county": "Catahoula",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9987,
+   "p_season": 0.8402,
+   "weeks_model": 33.98
+  },
+  {
+   "fips": "22029",
+   "county": "Concordia",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9971,
+   "p_season": 0.8289,
+   "weeks_model": 36.97
+  },
+  {
+   "fips": "22033",
+   "county": "East Baton Rouge",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.998,
+   "p_season": 0.7843,
+   "weeks_model": 38.51
+  },
+  {
+   "fips": "22035",
+   "county": "East Carroll",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9988,
+   "p_season": 0.8282,
+   "weeks_model": 32.67
+  },
+  {
+   "fips": "22037",
+   "county": "East Feliciana",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9963,
+   "p_season": 0.7994,
+   "weeks_model": 36.58
+  },
+  {
+   "fips": "22041",
+   "county": "Franklin",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9987,
+   "p_season": 0.835,
+   "weeks_model": 32.99
+  },
+  {
+   "fips": "22047",
+   "county": "Iberville",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9984,
+   "p_season": 0.7747,
+   "weeks_model": 39.02
+  },
+  {
+   "fips": "22051",
+   "county": "Jefferson",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.5451,
+   "p_season": 0.5788,
+   "weeks_model": 27.78
+  },
+  {
+   "fips": "22057",
+   "county": "Lafourche",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9665,
+   "p_season": 0.7291,
+   "weeks_model": 35.97
+  },
+  {
+   "fips": "22063",
+   "county": "Livingston",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9972,
+   "p_season": 0.7785,
+   "weeks_model": 36.36
+  },
+  {
+   "fips": "22065",
+   "county": "Madison",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9976,
+   "p_season": 0.8554,
+   "weeks_model": 33.41
+  },
+  {
+   "fips": "22071",
+   "county": "Orleans",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.506,
+   "p_season": 0.5689,
+   "weeks_model": 27.66
+  },
+  {
+   "fips": "22075",
+   "county": "Plaquemines",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.5498,
+   "p_season": 0.6189,
+   "weeks_model": 30.63
+  },
+  {
+   "fips": "22077",
+   "county": "Pointe Coupee",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9983,
+   "p_season": 0.839,
+   "weeks_model": 37.51
+  },
+  {
+   "fips": "22089",
+   "county": "St. Charles",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.5145,
+   "p_season": 0.5786,
+   "weeks_model": 27.91
+  },
+  {
+   "fips": "22093",
+   "county": "St. James",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9643,
+   "p_season": 0.7122,
+   "weeks_model": 37.31
+  },
+  {
+   "fips": "22095",
+   "county": "St. John the Baptist",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9709,
+   "p_season": 0.703,
+   "weeks_model": 36.64
+  },
+  {
+   "fips": "22099",
+   "county": "St. Martin",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9985,
+   "p_season": 0.8077,
+   "weeks_model": 36.71
+  },
+  {
+   "fips": "22103",
+   "county": "St. Tammany",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9637,
+   "p_season": 0.6919,
+   "weeks_model": 38.31
+  },
+  {
+   "fips": "22107",
+   "county": "Tensas",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9971,
+   "p_season": 0.836,
+   "weeks_model": 35.63
+  },
+  {
+   "fips": "22121",
+   "county": "West Baton Rouge",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9968,
+   "p_season": 0.7688,
+   "weeks_model": 39.76
+  },
+  {
+   "fips": "22123",
+   "county": "West Carroll",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9971,
+   "p_season": 0.8273,
+   "weeks_model": 34.68
+  },
+  {
+   "fips": "22125",
+   "county": "West Feliciana",
+   "state": "Louisiana",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9993,
+   "p_season": 0.8651,
+   "weeks_model": 39.27
+  },
+  {
+   "fips": "27001",
+   "county": "Aitkin",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.0989,
+   "p_season": 0.379,
+   "weeks_model": 20.59
+  },
+  {
+   "fips": "27003",
+   "county": "Anoka",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1164,
+   "p_season": 0.2632,
+   "weeks_model": 17.68
+  },
+  {
+   "fips": "27005",
+   "county": "Becker",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.0961,
+   "p_season": 0.4142,
+   "weeks_model": 20.27
+  },
+  {
+   "fips": "27007",
+   "county": "Beltrami",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0176,
+   "p_season": 0.0783,
+   "weeks_model": 7.09
+  },
+  {
+   "fips": "27009",
+   "county": "Benton",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0302,
+   "p_season": 0.1284,
+   "weeks_model": 11.49
+  },
+  {
+   "fips": "27019",
+   "county": "Carver",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0223,
+   "p_season": 0.1155,
+   "weeks_model": 11.87
+  },
+  {
+   "fips": "27021",
+   "county": "Cass",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0178,
+   "p_season": 0.1263,
+   "weeks_model": 11.01
+  },
+  {
+   "fips": "27029",
+   "county": "Clearwater",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0046,
+   "p_season": 0.1794,
+   "weeks_model": 12.78
+  },
+  {
+   "fips": "27035",
+   "county": "Crow Wing",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0191,
+   "p_season": 0.1305,
+   "weeks_model": 11.78
+  },
+  {
+   "fips": "27037",
+   "county": "Dakota",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.0949,
+   "p_season": 0.3173,
+   "weeks_model": 19.84
+  },
+  {
+   "fips": "27049",
+   "county": "Goodhue",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1316,
+   "p_season": 0.3411,
+   "weeks_model": 21.8
+  },
+  {
+   "fips": "27053",
+   "county": "Hennepin",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.0866,
+   "p_season": 0.32,
+   "weeks_model": 19.62
+  },
+  {
+   "fips": "27055",
+   "county": "Houston",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.001,
+   "p_season": 0.0885,
+   "weeks_model": 10.37
+  },
+  {
+   "fips": "27057",
+   "county": "Hubbard",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.019,
+   "p_season": 0.1554,
+   "weeks_model": 12.31
+  },
+  {
+   "fips": "27059",
+   "county": "Isanti",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1222,
+   "p_season": 0.2921,
+   "weeks_model": 19.2
+  },
+  {
+   "fips": "27061",
+   "county": "Itasca",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0201,
+   "p_season": 0.1319,
+   "weeks_model": 10.03
+  },
+  {
+   "fips": "27087",
+   "county": "Mahnomen",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0232,
+   "p_season": 0.2208,
+   "weeks_model": 14.48
+  },
+  {
+   "fips": "27093",
+   "county": "Meeker",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0078,
+   "p_season": 0.0691,
+   "weeks_model": 12.1
+  },
+  {
+   "fips": "27097",
+   "county": "Morrison",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0243,
+   "p_season": 0.1245,
+   "weeks_model": 11.82
+  },
+  {
+   "fips": "27123",
+   "county": "Ramsey",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.0805,
+   "p_season": 0.3413,
+   "weeks_model": 19.81
+  },
+  {
+   "fips": "27139",
+   "county": "Scott",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0222,
+   "p_season": 0.1182,
+   "weeks_model": 11.87
+  },
+  {
+   "fips": "27141",
+   "county": "Sherburne",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1171,
+   "p_season": 0.2611,
+   "weeks_model": 17.88
+  },
+  {
+   "fips": "27145",
+   "county": "Stearns",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0237,
+   "p_season": 0.1365,
+   "weeks_model": 11.43
+  },
+  {
+   "fips": "27153",
+   "county": "Todd",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0236,
+   "p_season": 0.1654,
+   "weeks_model": 11.44
+  },
+  {
+   "fips": "27157",
+   "county": "Wabasha",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1335,
+   "p_season": 0.3306,
+   "weeks_model": 22.15
+  },
+  {
+   "fips": "27163",
+   "county": "Washington",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.0785,
+   "p_season": 0.3385,
+   "weeks_model": 19.73
+  },
+  {
+   "fips": "27169",
+   "county": "Winona",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0043,
+   "p_season": 0.1515,
+   "weeks_model": 13.79
+  },
+  {
+   "fips": "27171",
+   "county": "Wright",
+   "state": "Minnesota",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1168,
+   "p_season": 0.2611,
+   "weeks_model": 17.98
+  },
+  {
+   "fips": "28001",
+   "county": "Adams",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9972,
+   "p_season": 0.8276,
+   "weeks_model": 36.8
+  },
+  {
+   "fips": "28011",
+   "county": "Bolivar",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9999,
+   "p_season": 0.9378,
+   "weeks_model": 36.26
+  },
+  {
+   "fips": "28021",
+   "county": "Claiborne",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9987,
+   "p_season": 0.8267,
+   "weeks_model": 34.55
+  },
+  {
+   "fips": "28027",
+   "county": "Coahoma",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9999,
+   "p_season": 0.9145,
+   "weeks_model": 36.39
+  },
+  {
+   "fips": "28033",
+   "county": "DeSoto",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9966,
+   "p_season": 0.8018,
+   "weeks_model": 33.35
+  },
+  {
+   "fips": "28049",
+   "county": "Hinds",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9984,
+   "p_season": 0.7908,
+   "weeks_model": 34.08
+  },
+  {
+   "fips": "28055",
+   "county": "Issaquena",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.999,
+   "p_season": 0.8731,
+   "weeks_model": 33.5
+  },
+  {
+   "fips": "28063",
+   "county": "Jefferson",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9971,
+   "p_season": 0.8095,
+   "weeks_model": 36.39
+  },
+  {
+   "fips": "28119",
+   "county": "Quitman",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9993,
+   "p_season": 0.8872,
+   "weeks_model": 38.02
+  },
+  {
+   "fips": "28125",
+   "county": "Sharkey",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9995,
+   "p_season": 0.8606,
+   "weeks_model": 32.84
+  },
+  {
+   "fips": "28133",
+   "county": "Sunflower",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9998,
+   "p_season": 0.9162,
+   "weeks_model": 35.75
+  },
+  {
+   "fips": "28137",
+   "county": "Tate",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.998,
+   "p_season": 0.8404,
+   "weeks_model": 38.27
+  },
+  {
+   "fips": "28143",
+   "county": "Tunica",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9998,
+   "p_season": 0.8731,
+   "weeks_model": 35.7
+  },
+  {
+   "fips": "28149",
+   "county": "Warren",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9988,
+   "p_season": 0.8504,
+   "weeks_model": 33.07
+  },
+  {
+   "fips": "28151",
+   "county": "Washington",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9998,
+   "p_season": 0.9212,
+   "weeks_model": 31.18
+  },
+  {
+   "fips": "28157",
+   "county": "Wilkinson",
+   "state": "Mississippi",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.997,
+   "p_season": 0.8255,
+   "weeks_model": 38.13
+  },
+  {
+   "fips": "29003",
+   "county": "Andrew",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0003,
+   "p_season": 0.0332,
+   "weeks_model": 9.56
+  },
+  {
+   "fips": "29005",
+   "county": "Atchison",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0432,
+   "weeks_model": 9.43
+  },
+  {
+   "fips": "29017",
+   "county": "Bollinger",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1696,
+   "p_season": 0.4275,
+   "weeks_model": 23.11
+  },
+  {
+   "fips": "29019",
+   "county": "Boone",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.4388,
+   "p_season": 0.5341,
+   "weeks_model": 24.75
+  },
+  {
+   "fips": "29021",
+   "county": "Buchanan",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.001,
+   "p_season": 0.0284,
+   "weeks_model": 9.4
+  },
+  {
+   "fips": "29027",
+   "county": "Callaway",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.4438,
+   "p_season": 0.5009,
+   "weeks_model": 25.06
+  },
+  {
+   "fips": "29031",
+   "county": "Cape Girardeau",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1613,
+   "p_season": 0.4292,
+   "weeks_model": 23.66
+  },
+  {
+   "fips": "29033",
+   "county": "Carroll",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0238,
+   "p_season": 0.1481,
+   "weeks_model": 13.72
+  },
+  {
+   "fips": "29041",
+   "county": "Chariton",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0352,
+   "p_season": 0.248,
+   "weeks_model": 15.36
+  },
+  {
+   "fips": "29045",
+   "county": "Clark",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0469,
+   "p_season": 0.2522,
+   "weeks_model": 14.64
+  },
+  {
+   "fips": "29047",
+   "county": "Clay",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0037,
+   "p_season": 0.1037,
+   "weeks_model": 10.48
+  },
+  {
+   "fips": "29049",
+   "county": "Clinton",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0023,
+   "p_season": 0.0415,
+   "weeks_model": 9.91
+  },
+  {
+   "fips": "29051",
+   "county": "Cole",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.526,
+   "p_season": 0.5189,
+   "weeks_model": 26.31
+  },
+  {
+   "fips": "29053",
+   "county": "Cooper",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.1801,
+   "p_season": 0.3281,
+   "weeks_model": 20.03
+  },
+  {
+   "fips": "29063",
+   "county": "DeKalb",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0004,
+   "p_season": 0.0478,
+   "weeks_model": 9.56
+  },
+  {
+   "fips": "29069",
+   "county": "Dunklin",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9881,
+   "p_season": 0.5952,
+   "weeks_model": 31.17
+  },
+  {
+   "fips": "29071",
+   "county": "Franklin",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.4476,
+   "p_season": 0.4834,
+   "weeks_model": 25.43
+  },
+  {
+   "fips": "29073",
+   "county": "Gasconade",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.3689,
+   "p_season": 0.4695,
+   "weeks_model": 25.65
+  },
+  {
+   "fips": "29087",
+   "county": "Holt",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0002,
+   "p_season": 0.0263,
+   "weeks_model": 9.21
+  },
+  {
+   "fips": "29089",
+   "county": "Howard",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0945,
+   "p_season": 0.3489,
+   "weeks_model": 19.23
+  },
+  {
+   "fips": "29095",
+   "county": "Jackson",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0216,
+   "p_season": 0.2148,
+   "weeks_model": 12.42
+  },
+  {
+   "fips": "29099",
+   "county": "Jefferson",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.2763,
+   "p_season": 0.4369,
+   "weeks_model": 23.29
+  },
+  {
+   "fips": "29101",
+   "county": "Johnson",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.1804,
+   "p_season": 0.432,
+   "weeks_model": 20.65
+  },
+  {
+   "fips": "29107",
+   "county": "Lafayette",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0309,
+   "p_season": 0.2441,
+   "weeks_model": 12.7
+  },
+  {
+   "fips": "29111",
+   "county": "Lewis",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.065,
+   "p_season": 0.307,
+   "weeks_model": 15.62
+  },
+  {
+   "fips": "29113",
+   "county": "Lincoln",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.4095,
+   "p_season": 0.592,
+   "weeks_model": 24.73
+  },
+  {
+   "fips": "29115",
+   "county": "Linn",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0031,
+   "p_season": 0.1252,
+   "weeks_model": 12.7
+  },
+  {
+   "fips": "29127",
+   "county": "Marion",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.3127,
+   "p_season": 0.5307,
+   "weeks_model": 25.13
+  },
+  {
+   "fips": "29131",
+   "county": "Miller",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 4,
+   "p_model": 0.9879,
+   "p_season": 0.7231,
+   "weeks_model": 29.66
+  },
+  {
+   "fips": "29133",
+   "county": "Mississippi",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0422,
+   "p_season": 0.2735,
+   "weeks_model": 14.86
+  },
+  {
+   "fips": "29135",
+   "county": "Moniteau",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.5397,
+   "p_season": 0.5366,
+   "weeks_model": 26.63
+  },
+  {
+   "fips": "29139",
+   "county": "Montgomery",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 3,
+   "p_model": 0.9068,
+   "p_season": 0.6557,
+   "weeks_model": 31.93
+  },
+  {
+   "fips": "29143",
+   "county": "New Madrid",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.1174,
+   "p_season": 0.4107,
+   "weeks_model": 21.88
+  },
+  {
+   "fips": "29151",
+   "county": "Osage",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.4773,
+   "p_season": 0.4964,
+   "weeks_model": 26.3
+  },
+  {
+   "fips": "29155",
+   "county": "Pemiscot",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9656,
+   "p_season": 0.6169,
+   "weeks_model": 31.39
+  },
+  {
+   "fips": "29157",
+   "county": "Perry",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.8557,
+   "p_season": 0.5397,
+   "weeks_model": 29.67
+  },
+  {
+   "fips": "29163",
+   "county": "Pike",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9143,
+   "p_season": 0.6444,
+   "weeks_model": 34.37
+  },
+  {
+   "fips": "29165",
+   "county": "Platte",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0031,
+   "p_season": 0.0301,
+   "weeks_model": 8.84
+  },
+  {
+   "fips": "29173",
+   "county": "Ralls",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.8802,
+   "p_season": 0.6227,
+   "weeks_model": 33.35
+  },
+  {
+   "fips": "29175",
+   "county": "Randolph",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0886,
+   "p_season": 0.3149,
+   "weeks_model": 16.87
+  },
+  {
+   "fips": "29177",
+   "county": "Ray",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0034,
+   "p_season": 0.1324,
+   "weeks_model": 10.13
+  },
+  {
+   "fips": "29183",
+   "county": "St. Charles",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.4668,
+   "p_season": 0.5066,
+   "weeks_model": 24.78
+  },
+  {
+   "fips": "29186",
+   "county": "Ste. Genevieve",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.8761,
+   "p_season": 0.5797,
+   "weeks_model": 30.78
+  },
+  {
+   "fips": "29187",
+   "county": "St. Francois",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.8806,
+   "p_season": 0.5856,
+   "weeks_model": 30.28
+  },
+  {
+   "fips": "29189",
+   "county": "St. Louis",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.3168,
+   "p_season": 0.4258,
+   "weeks_model": 21.84
+  },
+  {
+   "fips": "29195",
+   "county": "Saline",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0657,
+   "p_season": 0.3295,
+   "weeks_model": 17.98
+  },
+  {
+   "fips": "29201",
+   "county": "Scott",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.2453,
+   "p_season": 0.4941,
+   "weeks_model": 23.98
+  },
+  {
+   "fips": "29207",
+   "county": "Stoddard",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.3186,
+   "p_season": 0.4813,
+   "weeks_model": 25.22
+  },
+  {
+   "fips": "29219",
+   "county": "Warren",
+   "state": "Missouri",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.4426,
+   "p_season": 0.4996,
+   "weeks_model": 25.55
+  },
+  {
+   "fips": "29221",
+   "county": "Washington",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.8926,
+   "p_season": 0.5945,
+   "weeks_model": 31.05
+  },
+  {
+   "fips": "29510",
+   "county": "St. Louis",
+   "state": "Missouri",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.1568,
+   "p_season": 0.4265,
+   "weeks_model": 21.17
+  },
+  {
+   "fips": "30007",
+   "county": "Broadwater",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0027,
+   "p_season": 0.0559,
+   "weeks_model": 5.88
+  },
+  {
+   "fips": "30013",
+   "county": "Cascade",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0649,
+   "p_season": 0.2146,
+   "weeks_model": 11.96
+  },
+  {
+   "fips": "30015",
+   "county": "Chouteau",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0016,
+   "p_season": 0.0845,
+   "weeks_model": 9.41
+  },
+  {
+   "fips": "30033",
+   "county": "Garfield",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.003,
+   "p_season": 0.1761,
+   "weeks_model": 8.79
+  },
+  {
+   "fips": "30049",
+   "county": "Lewis and Clark",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.2797,
+   "p_season": 0.3956,
+   "weeks_model": 17.92
+  },
+  {
+   "fips": "30055",
+   "county": "McCone",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0115,
+   "p_season": 0.248,
+   "weeks_model": 9.15
+  },
+  {
+   "fips": "30059",
+   "county": "Meagher",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0252,
+   "p_season": 0.0635,
+   "weeks_model": 5.47
+  },
+  {
+   "fips": "30069",
+   "county": "Petroleum",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.004,
+   "p_season": 0.1159,
+   "weeks_model": 8.8
+  },
+  {
+   "fips": "30083",
+   "county": "Richland",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.0427,
+   "p_season": 0.2788,
+   "weeks_model": 17.94
+  },
+  {
+   "fips": "30085",
+   "county": "Roosevelt",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.0436,
+   "p_season": 0.357,
+   "weeks_model": 16.45
+  },
+  {
+   "fips": "30105",
+   "county": "Valley",
+   "state": "Montana",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0004,
+   "p_season": 0.0213,
+   "weeks_model": 4.79
+  },
+  {
+   "fips": "31015",
+   "county": "Boyd",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0121,
+   "p_season": 0.1107,
+   "weeks_model": 11.26
+  },
+  {
+   "fips": "31021",
+   "county": "Burt",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0005,
+   "p_season": 0.0305,
+   "weeks_model": 8.82
+  },
+  {
+   "fips": "31025",
+   "county": "Cass",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0385,
+   "weeks_model": 9.87
+  },
+  {
+   "fips": "31027",
+   "county": "Cedar",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0084,
+   "p_season": 0.0949,
+   "weeks_model": 6.74
+  },
+  {
+   "fips": "31039",
+   "county": "Cuming",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0005,
+   "p_season": 0.0313,
+   "weeks_model": 7.2
+  },
+  {
+   "fips": "31043",
+   "county": "Dakota",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0119,
+   "p_season": 0.0609,
+   "weeks_model": 6.07
+  },
+  {
+   "fips": "31051",
+   "county": "Dixon",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0143,
+   "p_season": 0.0967,
+   "weeks_model": 7.31
+  },
+  {
+   "fips": "31053",
+   "county": "Dodge",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0001,
+   "p_season": 0.0228,
+   "weeks_model": 8.2
+  },
+  {
+   "fips": "31055",
+   "county": "Douglas",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0252,
+   "weeks_model": 7.19
+  },
+  {
+   "fips": "31097",
+   "county": "Johnson",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0001,
+   "p_season": 0.0483,
+   "weeks_model": 10.35
+  },
+  {
+   "fips": "31107",
+   "county": "Knox",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0323,
+   "p_season": 0.1481,
+   "weeks_model": 12.1
+  },
+  {
+   "fips": "31127",
+   "county": "Nemaha",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0486,
+   "weeks_model": 10.06
+  },
+  {
+   "fips": "31131",
+   "county": "Otoe",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0427,
+   "weeks_model": 10.33
+  },
+  {
+   "fips": "31147",
+   "county": "Richardson",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0001,
+   "p_season": 0.0483,
+   "weeks_model": 10.35
+  },
+  {
+   "fips": "31153",
+   "county": "Sarpy",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0329,
+   "weeks_model": 9.69
+  },
+  {
+   "fips": "31173",
+   "county": "Thurston",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0019,
+   "p_season": 0.0633,
+   "weeks_model": 6.31
+  },
+  {
+   "fips": "31177",
+   "county": "Washington",
+   "state": "Nebraska",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0262,
+   "weeks_model": 8.37
+  },
+  {
+   "fips": "32003",
+   "county": "Clark",
+   "state": "Nevada",
+   "river": "Colorado",
+   "cls": 0,
+   "p_model": 0.0175,
+   "p_season": 0.1349,
+   "weeks_model": 9.69
+  },
+  {
+   "fips": "35001",
+   "county": "Bernalillo",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 1,
+   "p_model": 0.0084,
+   "p_season": 0.154,
+   "weeks_model": 8.29
+  },
+  {
+   "fips": "35013",
+   "county": "Do\u00f1a Ana",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0075,
+   "p_season": 0.0562,
+   "weeks_model": 6.45
+  },
+  {
+   "fips": "35028",
+   "county": "Los Alamos",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0107,
+   "p_season": 0.1003,
+   "weeks_model": 11.83
+  },
+  {
+   "fips": "35043",
+   "county": "Sandoval",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0123,
+   "p_season": 0.1321,
+   "weeks_model": 11.12
+  },
+  {
+   "fips": "35049",
+   "county": "Santa Fe",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 2,
+   "p_model": 0.0515,
+   "p_season": 0.2211,
+   "weeks_model": 14.73
+  },
+  {
+   "fips": "35051",
+   "county": "Sierra",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0063,
+   "p_season": 0.096,
+   "weeks_model": 7.86
+  },
+  {
+   "fips": "35053",
+   "county": "Socorro",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0114,
+   "p_season": 0.1226,
+   "weeks_model": 8.25
+  },
+  {
+   "fips": "35055",
+   "county": "Taos",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 2,
+   "p_model": 0.0524,
+   "p_season": 0.2102,
+   "weeks_model": 13.94
+  },
+  {
+   "fips": "35061",
+   "county": "Valencia",
+   "state": "New Mexico",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0118,
+   "p_season": 0.1386,
+   "weeks_model": 9.43
+  },
+  {
+   "fips": "38015",
+   "county": "Burleigh",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 3,
+   "p_model": 0.9225,
+   "p_season": 0.6642,
+   "weeks_model": 33.71
+  },
+  {
+   "fips": "38025",
+   "county": "Dunn",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 3,
+   "p_model": 0.9282,
+   "p_season": 0.6191,
+   "weeks_model": 30.86
+  },
+  {
+   "fips": "38029",
+   "county": "Emmons",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.1955,
+   "p_season": 0.4698,
+   "weeks_model": 24.68
+  },
+  {
+   "fips": "38053",
+   "county": "McKenzie",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.0961,
+   "p_season": 0.3375,
+   "weeks_model": 21.31
+  },
+  {
+   "fips": "38055",
+   "county": "McLean",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 3,
+   "p_model": 0.9291,
+   "p_season": 0.6705,
+   "weeks_model": 32.36
+  },
+  {
+   "fips": "38057",
+   "county": "Mercer",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 3,
+   "p_model": 0.9304,
+   "p_season": 0.6537,
+   "weeks_model": 32.07
+  },
+  {
+   "fips": "38059",
+   "county": "Morton",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 3,
+   "p_model": 0.9381,
+   "p_season": 0.6541,
+   "weeks_model": 33.47
+  },
+  {
+   "fips": "38061",
+   "county": "Mountrail",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.1353,
+   "p_season": 0.4265,
+   "weeks_model": 18.14
+  },
+  {
+   "fips": "38065",
+   "county": "Oliver",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 3,
+   "p_model": 0.928,
+   "p_season": 0.6671,
+   "weeks_model": 32.64
+  },
+  {
+   "fips": "38105",
+   "county": "Williams",
+   "state": "North Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.0958,
+   "p_season": 0.3865,
+   "weeks_model": 15.18
+  },
+  {
+   "fips": "39001",
+   "county": "Adams",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0021,
+   "p_season": 0.0326,
+   "weeks_model": 10.51
+  },
+  {
+   "fips": "39009",
+   "county": "Athens",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0003,
+   "p_season": 0.0448,
+   "weeks_model": 12.14
+  },
+  {
+   "fips": "39013",
+   "county": "Belmont",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0007,
+   "p_season": 0.0295,
+   "weeks_model": 8.71
+  },
+  {
+   "fips": "39015",
+   "county": "Brown",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0032,
+   "p_season": 0.046,
+   "weeks_model": 12.43
+  },
+  {
+   "fips": "39017",
+   "county": "Butler",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0048,
+   "p_season": 0.0435,
+   "weeks_model": 12.55
+  },
+  {
+   "fips": "39019",
+   "county": "Carroll",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0062,
+   "p_season": 0.0261,
+   "weeks_model": 9.11
+  },
+  {
+   "fips": "39025",
+   "county": "Clermont",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0052,
+   "p_season": 0.0299,
+   "weeks_model": 11.18
+  },
+  {
+   "fips": "39029",
+   "county": "Columbiana",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0082,
+   "p_season": 0.0277,
+   "weeks_model": 9.67
+  },
+  {
+   "fips": "39053",
+   "county": "Gallia",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0003,
+   "p_season": 0.0448,
+   "weeks_model": 12.04
+  },
+  {
+   "fips": "39061",
+   "county": "Hamilton",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0054,
+   "p_season": 0.0366,
+   "weeks_model": 12.49
+  },
+  {
+   "fips": "39067",
+   "county": "Harrison",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0043,
+   "p_season": 0.026,
+   "weeks_model": 9.43
+  },
+  {
+   "fips": "39079",
+   "county": "Jackson",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0003,
+   "p_season": 0.0448,
+   "weeks_model": 12.04
+  },
+  {
+   "fips": "39081",
+   "county": "Jefferson",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0077,
+   "p_season": 0.0275,
+   "weeks_model": 9.31
+  },
+  {
+   "fips": "39087",
+   "county": "Lawrence",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0021,
+   "p_season": 0.0488,
+   "weeks_model": 12.66
+  },
+  {
+   "fips": "39099",
+   "county": "Mahoning",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0104,
+   "p_season": 0.0437,
+   "weeks_model": 13.32
+  },
+  {
+   "fips": "39105",
+   "county": "Meigs",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0003,
+   "p_season": 0.0448,
+   "weeks_model": 12.04
+  },
+  {
+   "fips": "39111",
+   "county": "Monroe",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0004,
+   "p_season": 0.0322,
+   "weeks_model": 9.22
+  },
+  {
+   "fips": "39115",
+   "county": "Morgan",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0003,
+   "p_season": 0.0383,
+   "weeks_model": 11.3
+  },
+  {
+   "fips": "39121",
+   "county": "Noble",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0004,
+   "p_season": 0.0307,
+   "weeks_model": 9.38
+  },
+  {
+   "fips": "39131",
+   "county": "Pike",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0003,
+   "p_season": 0.045,
+   "weeks_model": 12.61
+  },
+  {
+   "fips": "39145",
+   "county": "Scioto",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.002,
+   "p_season": 0.0326,
+   "weeks_model": 10.51
+  },
+  {
+   "fips": "39163",
+   "county": "Vinton",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0003,
+   "p_season": 0.0448,
+   "weeks_model": 12.04
+  },
+  {
+   "fips": "39165",
+   "county": "Warren",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0004,
+   "p_season": 0.0626,
+   "weeks_model": 14.05
+  },
+  {
+   "fips": "39167",
+   "county": "Washington",
+   "state": "Ohio",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0004,
+   "p_season": 0.0322,
+   "weeks_model": 9.65
+  },
+  {
+   "fips": "42003",
+   "county": "Allegheny",
+   "state": "Pennsylvania",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0075,
+   "p_season": 0.0319,
+   "weeks_model": 10.49
+  },
+  {
+   "fips": "42007",
+   "county": "Beaver",
+   "state": "Pennsylvania",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0082,
+   "p_season": 0.0277,
+   "weeks_model": 9.67
+  },
+  {
+   "fips": "42019",
+   "county": "Butler",
+   "state": "Pennsylvania",
+   "river": "Ohio",
+   "cls": 1,
+   "p_model": 0.0199,
+   "p_season": 0.0703,
+   "weeks_model": 12.84
+  },
+  {
+   "fips": "42059",
+   "county": "Greene",
+   "state": "Pennsylvania",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0007,
+   "p_season": 0.0322,
+   "weeks_model": 9.48
+  },
+  {
+   "fips": "42073",
+   "county": "Lawrence",
+   "state": "Pennsylvania",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0096,
+   "p_season": 0.0278,
+   "weeks_model": 10.17
+  },
+  {
+   "fips": "42125",
+   "county": "Washington",
+   "state": "Pennsylvania",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0007,
+   "p_season": 0.0307,
+   "weeks_model": 9.13
+  },
+  {
+   "fips": "46009",
+   "county": "Bon Homme",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0267,
+   "p_season": 0.1225,
+   "weeks_model": 6.94
+  },
+  {
+   "fips": "46015",
+   "county": "Brule",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0055,
+   "p_season": 0.0965,
+   "weeks_model": 7.9
+  },
+  {
+   "fips": "46017",
+   "county": "Buffalo",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0014,
+   "p_season": 0.0544,
+   "weeks_model": 8.94
+  },
+  {
+   "fips": "46021",
+   "county": "Campbell",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0656,
+   "p_season": 0.3007,
+   "weeks_model": 17.0
+  },
+  {
+   "fips": "46023",
+   "county": "Charles Mix",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0262,
+   "p_season": 0.1183,
+   "weeks_model": 7.15
+  },
+  {
+   "fips": "46027",
+   "county": "Clay",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0081,
+   "p_season": 0.0949,
+   "weeks_model": 7.62
+  },
+  {
+   "fips": "46041",
+   "county": "Dewey",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.111,
+   "p_season": 0.3396,
+   "weeks_model": 16.88
+  },
+  {
+   "fips": "46043",
+   "county": "Douglas",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0109,
+   "p_season": 0.0915,
+   "weeks_model": 9.95
+  },
+  {
+   "fips": "46053",
+   "county": "Gregory",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0106,
+   "p_season": 0.0967,
+   "weeks_model": 7.04
+  },
+  {
+   "fips": "46065",
+   "county": "Hughes",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0012,
+   "p_season": 0.0227,
+   "weeks_model": 4.27
+  },
+  {
+   "fips": "46069",
+   "county": "Hyde",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.1269,
+   "p_season": 0.2587,
+   "weeks_model": 17.67
+  },
+  {
+   "fips": "46085",
+   "county": "Lyman",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.005,
+   "p_season": 0.1081,
+   "weeks_model": 7.72
+  },
+  {
+   "fips": "46107",
+   "county": "Potter",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.1018,
+   "p_season": 0.3682,
+   "weeks_model": 21.02
+  },
+  {
+   "fips": "46117",
+   "county": "Stanley",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.1272,
+   "p_season": 0.2538,
+   "weeks_model": 15.34
+  },
+  {
+   "fips": "46119",
+   "county": "Sully",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.1002,
+   "p_season": 0.3372,
+   "weeks_model": 20.4
+  },
+  {
+   "fips": "46125",
+   "county": "Turner",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0141,
+   "p_season": 0.0858,
+   "weeks_model": 8.16
+  },
+  {
+   "fips": "46127",
+   "county": "Union",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 0,
+   "p_model": 0.0159,
+   "p_season": 0.0978,
+   "weeks_model": 7.47
+  },
+  {
+   "fips": "46129",
+   "county": "Walworth",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 2,
+   "p_model": 0.1515,
+   "p_season": 0.3484,
+   "weeks_model": 20.34
+  },
+  {
+   "fips": "46135",
+   "county": "Yankton",
+   "state": "South Dakota",
+   "river": "Missouri",
+   "cls": 1,
+   "p_model": 0.0269,
+   "p_season": 0.1315,
+   "weeks_model": 8.0
+  },
+  {
+   "fips": "47033",
+   "county": "Crockett",
+   "state": "Tennessee",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.8925,
+   "p_season": 0.5779,
+   "weeks_model": 29.16
+  },
+  {
+   "fips": "47045",
+   "county": "Dyer",
+   "state": "Tennessee",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.8955,
+   "p_season": 0.5631,
+   "weeks_model": 29.35
+  },
+  {
+   "fips": "47075",
+   "county": "Haywood",
+   "state": "Tennessee",
+   "river": "Mississippi",
+   "cls": 3,
+   "p_model": 0.9178,
+   "p_season": 0.5736,
+   "weeks_model": 30.77
+  },
+  {
+   "fips": "47095",
+   "county": "Lake",
+   "state": "Tennessee",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.1172,
+   "p_season": 0.3785,
+   "weeks_model": 20.6
+  },
+  {
+   "fips": "47097",
+   "county": "Lauderdale",
+   "state": "Tennessee",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9932,
+   "p_season": 0.6038,
+   "weeks_model": 31.36
+  },
+  {
+   "fips": "47131",
+   "county": "Obion",
+   "state": "Tennessee",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0915,
+   "p_season": 0.3986,
+   "weeks_model": 22.28
+  },
+  {
+   "fips": "47157",
+   "county": "Shelby",
+   "state": "Tennessee",
+   "river": "Mississippi",
+   "cls": 4,
+   "p_model": 0.9927,
+   "p_season": 0.7684,
+   "weeks_model": 35.77
+  },
+  {
+   "fips": "47167",
+   "county": "Tipton",
+   "state": "Tennessee",
+   "river": "Mississippi",
+   "cls": 5,
+   "p_model": 0.9954,
+   "p_season": 0.656,
+   "weeks_model": 31.42
+  },
+  {
+   "fips": "48043",
+   "county": "Brewster",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.005,
+   "p_season": 0.1319,
+   "weeks_model": 14.45
+  },
+  {
+   "fips": "48061",
+   "county": "Cameron",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0066,
+   "p_season": 0.144,
+   "weeks_model": 11.76
+  },
+  {
+   "fips": "48127",
+   "county": "Dimmit",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 2,
+   "p_model": 0.0601,
+   "p_season": 0.2725,
+   "weeks_model": 14.24
+  },
+  {
+   "fips": "48141",
+   "county": "El Paso",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0004,
+   "p_season": 0.0321,
+   "weeks_model": 4.98
+  },
+  {
+   "fips": "48215",
+   "county": "Hidalgo",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0225,
+   "p_season": 0.2208,
+   "weeks_model": 12.62
+  },
+  {
+   "fips": "48229",
+   "county": "Hudspeth",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0138,
+   "p_season": 0.1389,
+   "weeks_model": 8.12
+  },
+  {
+   "fips": "48271",
+   "county": "Kinney",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0188,
+   "p_season": 0.1325,
+   "weeks_model": 8.01
+  },
+  {
+   "fips": "48323",
+   "county": "Maverick",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 1,
+   "p_model": 0.0403,
+   "p_season": 0.2189,
+   "weeks_model": 12.71
+  },
+  {
+   "fips": "48377",
+   "county": "Presidio",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.005,
+   "p_season": 0.1319,
+   "weeks_model": 14.53
+  },
+  {
+   "fips": "48427",
+   "county": "Starr",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.032,
+   "p_season": 0.1913,
+   "weeks_model": 14.47
+  },
+  {
+   "fips": "48465",
+   "county": "Val Verde",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0085,
+   "p_season": 0.1212,
+   "weeks_model": 7.86
+  },
+  {
+   "fips": "48479",
+   "county": "Webb",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 3,
+   "p_model": 0.8251,
+   "p_season": 0.4289,
+   "weeks_model": 24.86
+  },
+  {
+   "fips": "48489",
+   "county": "Willacy",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 0,
+   "p_model": 0.0196,
+   "p_season": 0.1883,
+   "weeks_model": 12.55
+  },
+  {
+   "fips": "48505",
+   "county": "Zapata",
+   "state": "Texas",
+   "river": "Rio Grande",
+   "cls": 2,
+   "p_model": 0.1096,
+   "p_season": 0.3185,
+   "weeks_model": 17.75
+  },
+  {
+   "fips": "49019",
+   "county": "Grand",
+   "state": "Utah",
+   "river": "Colorado",
+   "cls": 1,
+   "p_model": 0.0256,
+   "p_season": 0.2246,
+   "weeks_model": 11.27
+  },
+  {
+   "fips": "49025",
+   "county": "Kane",
+   "state": "Utah",
+   "river": "Colorado",
+   "cls": 0,
+   "p_model": 0.0141,
+   "p_season": 0.1776,
+   "weeks_model": 11.57
+  },
+  {
+   "fips": "54009",
+   "county": "Brooke",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0053,
+   "p_season": 0.0273,
+   "weeks_model": 9.63
+  },
+  {
+   "fips": "54011",
+   "county": "Cabell",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0366,
+   "weeks_model": 8.82
+  },
+  {
+   "fips": "54017",
+   "county": "Doddridge",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0005,
+   "p_season": 0.0322,
+   "weeks_model": 9.45
+  },
+  {
+   "fips": "54029",
+   "county": "Hancock",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0078,
+   "p_season": 0.0277,
+   "weeks_model": 9.86
+  },
+  {
+   "fips": "54035",
+   "county": "Jackson",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0419,
+   "weeks_model": 8.26
+  },
+  {
+   "fips": "54043",
+   "county": "Lincoln",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0444,
+   "weeks_model": 7.92
+  },
+  {
+   "fips": "54051",
+   "county": "Marshall",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0007,
+   "p_season": 0.0322,
+   "weeks_model": 9.48
+  },
+  {
+   "fips": "54053",
+   "county": "Mason",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0366,
+   "weeks_model": 8.82
+  },
+  {
+   "fips": "54069",
+   "county": "Ohio",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0007,
+   "p_season": 0.0322,
+   "weeks_model": 9.05
+  },
+  {
+   "fips": "54073",
+   "county": "Pleasants",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0004,
+   "p_season": 0.0322,
+   "weeks_model": 9.65
+  },
+  {
+   "fips": "54079",
+   "county": "Putnam",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0419,
+   "weeks_model": 8.0
+  },
+  {
+   "fips": "54085",
+   "county": "Ritchie",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0368,
+   "weeks_model": 10.21
+  },
+  {
+   "fips": "54087",
+   "county": "Roane",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.044,
+   "weeks_model": 7.69
+  },
+  {
+   "fips": "54095",
+   "county": "Tyler",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0002,
+   "p_season": 0.0322,
+   "weeks_model": 9.66
+  },
+  {
+   "fips": "54099",
+   "county": "Wayne",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0419,
+   "weeks_model": 8.41
+  },
+  {
+   "fips": "54103",
+   "county": "Wetzel",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0002,
+   "p_season": 0.0322,
+   "weeks_model": 9.81
+  },
+  {
+   "fips": "54105",
+   "county": "Wirt",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0,
+   "p_season": 0.0435,
+   "weeks_model": 11.9
+  },
+  {
+   "fips": "54107",
+   "county": "Wood",
+   "state": "West Virginia",
+   "river": "Ohio",
+   "cls": 0,
+   "p_model": 0.0002,
+   "p_season": 0.0448,
+   "weeks_model": 12.16
+  },
+  {
+   "fips": "55011",
+   "county": "Buffalo",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1169,
+   "p_season": 0.3031,
+   "weeks_model": 20.24
+  },
+  {
+   "fips": "55023",
+   "county": "Crawford",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0014,
+   "p_season": 0.0953,
+   "weeks_model": 12.87
+  },
+  {
+   "fips": "55043",
+   "county": "Grant",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0021,
+   "p_season": 0.0952,
+   "weeks_model": 13.29
+  },
+  {
+   "fips": "55063",
+   "county": "La Crosse",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0276,
+   "p_season": 0.1967,
+   "weeks_model": 15.87
+  },
+  {
+   "fips": "55065",
+   "county": "Lafayette",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 0,
+   "p_model": 0.0267,
+   "p_season": 0.0997,
+   "weeks_model": 11.61
+  },
+  {
+   "fips": "55081",
+   "county": "Monroe",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0206,
+   "p_season": 0.1819,
+   "weeks_model": 13.6
+  },
+  {
+   "fips": "55091",
+   "county": "Pepin",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1132,
+   "p_season": 0.3372,
+   "weeks_model": 21.87
+  },
+  {
+   "fips": "55093",
+   "county": "Pierce",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.11,
+   "p_season": 0.33,
+   "weeks_model": 21.24
+  },
+  {
+   "fips": "55109",
+   "county": "St. Croix",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1037,
+   "p_season": 0.3326,
+   "weeks_model": 18.19
+  },
+  {
+   "fips": "55121",
+   "county": "Trempealeau",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 2,
+   "p_model": 0.1242,
+   "p_season": 0.4384,
+   "weeks_model": 18.45
+  },
+  {
+   "fips": "55123",
+   "county": "Vernon",
+   "state": "Wisconsin",
+   "river": "Mississippi",
+   "cls": 1,
+   "p_model": 0.0277,
+   "p_season": 0.2151,
+   "weeks_model": 16.32
+  }
+ ]
+}
