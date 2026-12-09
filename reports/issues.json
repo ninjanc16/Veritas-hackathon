@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:10:14+00:00",
+  "generated_at": "2026-12-09T01:05:24+00:00",
   "drought_week": "2026-12-01",
   "counts": {
     "Critical": 0,
@@ -28,13 +28,13 @@
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-06T22:02",
+      "as_of": "2026-12-09T01:00",
       "rule": 9
     },
     {
       "severity": "Context",
       "title": "Live river flow in Big Bend",
-      "detail": "Rio Grande near Castolon: 23 cubic feet per second; Rio Grande at Rio Grande Village: 143 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
+      "detail": "Rio Grande near Castolon: 18 cubic feet per second; Rio Grande at Rio Grande Village: 140 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
       "who": "Water allocators",
       "where": [
         "48043"
@@ -44,7 +44,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-06T21:15",
+      "as_of": "2026-12-09T00:15",
       "rule": 10
     }
   ]

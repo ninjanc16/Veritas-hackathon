@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-06T22:09:45+00:00",
+  "refreshed_at": "2026-12-09T01:04:20+00:00",
   "sources": {
     "drought_monitor": {
       "updates": "weekly",
@@ -15,7 +15,7 @@
     },
     "reservoirs": {
       "updates": "daily",
-      "newest": "2026-12-06",
+      "newest": "2026-12-07",
       "changed": true,
       "ok": true
     },
