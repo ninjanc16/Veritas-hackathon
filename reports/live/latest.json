@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09T01:05:15+00:00",
+  "generated_at": "2026-12-10T05:22:02+00:00",
   "latest_week": "2026-12-01",
   "reservoir_systems": [
     {
       "name": "Amistad-Falcon",
       "counties": 10,
       "first_date": "1990-01-01",
-      "last_date": "2026-12-07"
+      "last_date": "2026-12-09"
     },
     {
       "name": "Elephant Butte",
       "counties": 4,
       "first_date": "1990-01-01",
-      "last_date": "2026-12-07"
+      "last_date": "2026-12-09"
     }
   ],
   "canals": {
