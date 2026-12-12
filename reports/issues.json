@@ -1,34 +1,80 @@
 {
-  "generated_at": "2026-12-11T07:26:50+00:00",
+  "generated_at": "2026-12-12T07:20:28+00:00",
   "drought_week": "2026-12-08",
   "counts": {
-    "Critical": 0,
-    "Important": 0,
+    "Critical": 1,
+    "Important": 2,
     "Context": 2
   },
   "not_reached": [],
   "note": "Each issue comes from a fixed rule over public data (the rules are listed at the top of src/farmdrought/issues.py). Cut-offs for reservoirs and rain are our own choices. Sealing issues assume unlined canals. An issue is a prompt to check, not a finding.",
   "issues": [
     {
+      "severity": "Critical",
+      "title": "Freeze Watch: Presidio, Texas, Brewster, Texas",
+      "detail": "Freeze Watch issued December 11 at 10:43PM MST until December 14 at 8:00AM MST by NWS Midland/Odessa TX Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "48377",
+        "48043"
+      ],
+      "states": [
+        "Texas"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-11T22:43",
+      "rule": 3
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Santa Fe, New Mexico",
+      "detail": "Winter Weather Advisory issued December 11 at 10:31PM MST until December 13 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35049"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-11T22:31",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Santa Fe, New Mexico, Taos, New Mexico",
+      "detail": "Winter Weather Advisory issued December 11 at 10:31PM MST until December 13 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35049",
+        "35055"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-11T22:31",
+      "rule": 8
+    },
+    {
       "severity": "Context",
-      "title": "No real rain forecast this week for 6 of 6 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado, Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "title": "No real rain forecast this week for 3 of 6 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
       "who": "Everyone planning water for the next week",
       "where": [
         "08003",
         "08023",
-        "08109",
-        "48127",
-        "48479",
-        "48505"
+        "08109"
       ],
       "states": [
-        "Colorado",
-        "Texas"
+        "Colorado"
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-11T07:18",
+      "as_of": "2026-12-12T07:18",
       "rule": 9
     },
     {
@@ -44,7 +90,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-11T07:00",
+      "as_of": "2026-12-12T07:00",
       "rule": 10
     }
   ]

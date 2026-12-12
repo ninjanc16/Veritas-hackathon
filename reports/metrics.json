@@ -1,6 +1,6 @@
 {
   "contract_version": 2,
-  "generated_at": "2026-12-11T07:24:28+00:00",
+  "generated_at": "2026-12-12T07:19:59+00:00",
   "is_final": true,
   "focus_river": "Rio Grande",
   "training_scope": "Rio Grande counties only",
@@ -986,13 +986,13 @@
         "name": "Amistad-Falcon",
         "counties": 10,
         "first_date": "1990-01-01",
-        "last_date": "2026-12-10"
+        "last_date": "2026-12-11"
       },
       {
         "name": "Elephant Butte",
         "counties": 4,
         "first_date": "1990-01-01",
-        "last_date": "2026-12-10"
+        "last_date": "2026-12-11"
       }
     ],
     "counties_without_reservoir": 17,
