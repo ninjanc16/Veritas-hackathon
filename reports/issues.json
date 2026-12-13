@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:20:28+00:00",
+  "generated_at": "2026-12-13T05:47:13+00:00",
   "drought_week": "2026-12-08",
   "counts": {
     "Critical": 1,
@@ -12,7 +12,7 @@
     {
       "severity": "Critical",
       "title": "Freeze Watch: Presidio, Texas, Brewster, Texas",
-      "detail": "Freeze Watch issued December 11 at 10:43PM MST until December 14 at 8:00AM MST by NWS Midland/Odessa TX Weather service severity: Severe.",
+      "detail": "Freeze Watch issued December 12 at 6:43PM CST until December 14 at 9:00AM CST by NWS Midland/Odessa TX Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "48377",
@@ -23,13 +23,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-11T22:43",
+      "as_of": "2026-12-12T18:43",
       "rule": 3
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Santa Fe, New Mexico",
-      "detail": "Winter Weather Advisory issued December 11 at 10:31PM MST until December 13 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 12 at 8:50PM MST until December 13 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35049"
@@ -39,13 +39,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-11T22:31",
+      "as_of": "2026-12-12T20:50",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Santa Fe, New Mexico, Taos, New Mexico",
-      "detail": "Winter Weather Advisory issued December 11 at 10:31PM MST until December 13 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 12 at 8:50PM MST until December 13 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35049",
@@ -56,31 +56,35 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-11T22:31",
+      "as_of": "2026-12-12T20:50",
       "rule": 8
     },
     {
       "severity": "Context",
-      "title": "No real rain forecast this week for 3 of 6 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "title": "No real rain forecast this week for 6 of 6 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado, Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
       "who": "Everyone planning water for the next week",
       "where": [
         "08003",
         "08023",
-        "08109"
+        "08109",
+        "48127",
+        "48479",
+        "48505"
       ],
       "states": [
-        "Colorado"
+        "Colorado",
+        "Texas"
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-12T07:18",
+      "as_of": "2026-12-13T05:45",
       "rule": 9
     },
     {
       "severity": "Context",
       "title": "Live river flow in Big Bend",
-      "detail": "Rio Grande near Castolon: 16 cubic feet per second; Rio Grande at Rio Grande Village: 135 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
+      "detail": "Rio Grande near Castolon: 19 cubic feet per second; Rio Grande at Rio Grande Village: 132 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
       "who": "Water allocators",
       "where": [
         "48043"
@@ -90,7 +94,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-12T07:00",
+      "as_of": "2026-12-13T05:15",
       "rule": 10
     }
   ]
