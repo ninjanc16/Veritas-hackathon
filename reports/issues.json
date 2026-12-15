@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T05:24:10+00:00",
+  "generated_at": "2026-12-15T11:46:40+00:00",
   "drought_week": "2026-12-08",
   "counts": {
-    "Critical": 2,
-    "Important": 5,
+    "Critical": 1,
+    "Important": 3,
     "Context": 2
   },
   "not_reached": [],
@@ -11,79 +11,43 @@
   "issues": [
     {
       "severity": "Critical",
-      "title": "Freeze Warning: Presidio, Texas, Brewster, Texas",
-      "detail": "Freeze Warning issued December 13 at 9:33PM CST until December 14 at 9:00AM CST by NWS Midland/Odessa TX Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48377",
-        "48043"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-13T21:33",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "Freeze Warning: Val Verde, Texas, Kinney, Texas",
-      "detail": "Freeze Warning issued December 13 at 10:46PM CST until December 14 at 9:00AM CST by NWS Austin/San Antonio TX Weather service severity: Severe.",
+      "title": "Freeze Warning: Val Verde, Texas, Kinney, Texas, Maverick, Texas, Dimmit, Texas",
+      "detail": "Freeze Warning issued December 15 at 4:34AM CST until December 15 at 8:00AM CST by NWS Austin/San Antonio TX Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "48465",
-        "48271"
+        "48271",
+        "48323",
+        "48127"
       ],
       "states": [
         "Texas"
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-13T22:46",
+      "as_of": "2026-12-15T04:34",
       "rule": 3
     },
     {
       "severity": "Important",
-      "title": "Cold Weather Advisory: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
-      "detail": "Cold Weather Advisory issued December 13 at 2:45PM MST until December 14 at 10:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "title": "Cold Weather Advisory: Santa Fe, New Mexico",
+      "detail": "Cold Weather Advisory issued December 14 at 11:10PM MST until December 15 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
-        "35051",
-        "35013"
+        "35049"
       ],
       "states": [
         "New Mexico"
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-13T14:45",
-      "rule": 8
-    },
-    {
-      "severity": "Important",
-      "title": "Cold Weather Advisory: Socorro, New Mexico, Santa Fe, New Mexico, Bernalillo, New Mexico, Sandoval, New Mexico, Valencia, New Mexico",
-      "detail": "Cold Weather Advisory issued December 13 at 7:04PM MST until December 14 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "35053",
-        "35049",
-        "35001",
-        "35043",
-        "35061"
-      ],
-      "states": [
-        "New Mexico"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-13T19:04",
+      "as_of": "2026-12-14T23:10",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "High Surf Advisory: Willacy, Texas, Cameron, Texas",
-      "detail": "High Surf Advisory issued December 13 at 12:27PM CST until December 14 at 6:00PM CST by NWS Brownsville TX Weather service severity: Minor.",
+      "detail": "High Surf Advisory issued December 15 at 1:26AM CST until December 15 at 6:00PM CST by NWS Brownsville TX Weather service severity: Minor.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "48489",
@@ -94,13 +58,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-13T12:27",
+      "as_of": "2026-12-15T01:26",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Rip Current Statement: Willacy, Texas, Cameron, Texas",
-      "detail": "Rip Current Statement issued December 13 at 12:27PM CST until December 14 at 6:00PM CST by NWS Brownsville TX Weather service severity: Moderate.",
+      "detail": "Rip Current Statement issued December 15 at 1:26AM CST until December 15 at 6:00PM CST by NWS Brownsville TX Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "48489",
@@ -111,33 +75,16 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-13T12:27",
-      "rule": 8
-    },
-    {
-      "severity": "Important",
-      "title": "Special Weather Statement: Kinney, Texas",
-      "detail": "Special Weather Statement issued December 13 at 1:56PM CST by NWS Austin/San Antonio TX Weather service severity: Moderate.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48271"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-13T13:56",
+      "as_of": "2026-12-15T01:26",
       "rule": 8
     },
     {
       "severity": "Context",
-      "title": "No real rain forecast this week for 6 of 6 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado, Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "title": "No real rain forecast this week for 5 of 6 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Saguache, Colorado, Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
       "who": "Everyone planning water for the next week",
       "where": [
         "08003",
-        "08023",
         "08109",
         "48127",
         "48479",
@@ -149,13 +96,13 @@
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-14T05:21",
+      "as_of": "2026-12-15T11:45",
       "rule": 9
     },
     {
       "severity": "Context",
       "title": "Live river flow in Big Bend",
-      "detail": "Rio Grande near Castolon: 20 cubic feet per second; Rio Grande at Rio Grande Village: 132 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
+      "detail": "Rio Grande near Castolon: 18 cubic feet per second; Rio Grande at Rio Grande Village: 129 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
       "who": "Water allocators",
       "where": [
         "48043"
@@ -165,7 +112,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-14T05:00",
+      "as_of": "2026-12-15T11:15",
       "rule": 10
     }
   ]

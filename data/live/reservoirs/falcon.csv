@@ -20,7 +20,7 @@
 #     for more detailed explanations see http://waterdatafortexas.org/reservoirs/glossary
 # 
 # Estimated daily average data for Falcon Reservoir
-#     generated: 2026-12-14T05:23:25.044442 UTC
+#     generated: 2026-12-15T11:46:12.806664 UTC
 #     url: http://www.waterdatafortexas.org/reservoirs/individual/falcon.csv
 # 
 # Footnote:
@@ -26813,4 +26813,6 @@ date,water_level,surface_area,reservoir_storage,conservation_storage,percent_ful
 2026-12-10,263.10,30218.96,514452,377802,24.2,1562367,47
 2026-12-11,263.10,30215.18,514343,377722,24.2,1562367,47
 2026-12-12,263.09,30212.73,514269,377668,24.2,1562367,47
-2026-12-13,263.11,30226.81,514692,377979,24.2,1562367,47
+2026-12-13,263.11,30232.13,514863,378104,24.2,1562367,47
+2026-12-14,263.18,30297.49,516921,379616,24.3,1562367,47
+2026-12-15,263.19,30307.47,517229,379842,24.3,1562367,47
