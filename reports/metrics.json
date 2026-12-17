@@ -1,6 +1,6 @@
 {
   "contract_version": 2,
-  "generated_at": "2026-12-16T22:27:22+00:00",
+  "generated_at": "2026-12-17T19:28:54+00:00",
   "is_final": true,
   "focus_river": "Rio Grande",
   "training_scope": "Rio Grande counties only",
@@ -21,7 +21,7 @@
     2019,
     2026
   ],
-  "latest_week": "2026-12-08",
+  "latest_week": "2026-12-15",
   "miss_cost": 3,
   "policies": [
     {
@@ -986,13 +986,13 @@
         "name": "Amistad-Falcon",
         "counties": 10,
         "first_date": "1990-01-01",
-        "last_date": "2026-12-16"
+        "last_date": "2026-12-17"
       },
       {
         "name": "Elephant Butte",
         "counties": 4,
         "first_date": "1990-01-01",
-        "last_date": "2026-12-16"
+        "last_date": "2026-12-17"
       }
     ],
     "counties_without_reservoir": 17,
@@ -1794,7 +1794,7 @@
         "fips": "08109",
         "county": "Saguache",
         "state": "Colorado",
-        "p_season": 0.645,
+        "p_season": 0.656,
         "inspect_first_km": 843.3,
         "leaky_soil_km": 852.2,
         "canal_km": 1011.4
@@ -1803,7 +1803,7 @@
         "fips": "08003",
         "county": "Alamosa",
         "state": "Colorado",
-        "p_season": 0.31,
+        "p_season": 0.349,
         "inspect_first_km": 524.2,
         "leaky_soil_km": 603.0,
         "canal_km": 723.7
@@ -1812,7 +1812,7 @@
         "fips": "08023",
         "county": "Costilla",
         "state": "Colorado",
-        "p_season": 0.273,
+        "p_season": 0.328,
         "inspect_first_km": 421.0,
         "leaky_soil_km": 421.0,
         "canal_km": 517.9
@@ -1821,7 +1821,7 @@
         "fips": "48479",
         "county": "Webb",
         "state": "Texas",
-        "p_season": 0.51,
+        "p_season": 0.598,
         "inspect_first_km": 1.6,
         "leaky_soil_km": 1.6,
         "canal_km": 41.1
@@ -1830,7 +1830,7 @@
         "fips": "08021",
         "county": "Conejos",
         "state": "Colorado",
-        "p_season": 0.161,
+        "p_season": 0.177,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 774.4,
         "canal_km": 919.7
@@ -1839,7 +1839,7 @@
         "fips": "08053",
         "county": "Hinsdale",
         "state": "Colorado",
-        "p_season": 0.188,
+        "p_season": 0.184,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 18.6,
         "canal_km": 45.0
@@ -1848,7 +1848,7 @@
         "fips": "08079",
         "county": "Mineral",
         "state": "Colorado",
-        "p_season": 0.234,
+        "p_season": 0.195,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 22.0,
         "canal_km": 26.3
@@ -1857,7 +1857,7 @@
         "fips": "08105",
         "county": "Rio Grande",
         "state": "Colorado",
-        "p_season": 0.18,
+        "p_season": 0.187,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 709.0,
         "canal_km": 791.3
@@ -1866,7 +1866,7 @@
         "fips": "08111",
         "county": "San Juan",
         "state": "Colorado",
-        "p_season": 0.171,
+        "p_season": 0.174,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 0.0,
         "canal_km": 2.5
@@ -1875,7 +1875,7 @@
         "fips": "35001",
         "county": "Bernalillo",
         "state": "New Mexico",
-        "p_season": 0.148,
+        "p_season": 0.152,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 372.4,
         "canal_km": 463.6
@@ -1884,7 +1884,7 @@
         "fips": "35013",
         "county": "Do\u00f1a Ana",
         "state": "New Mexico",
-        "p_season": 0.061,
+        "p_season": 0.079,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 402.2,
         "canal_km": 924.0
@@ -1893,7 +1893,7 @@
         "fips": "35028",
         "county": "Los Alamos",
         "state": "New Mexico",
-        "p_season": 0.107,
+        "p_season": 0.114,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 0.0,
         "canal_km": 0.0
@@ -1902,7 +1902,7 @@
         "fips": "35043",
         "county": "Sandoval",
         "state": "New Mexico",
-        "p_season": 0.125,
+        "p_season": 0.145,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 318.1,
         "canal_km": 450.7
@@ -1911,7 +1911,7 @@
         "fips": "35049",
         "county": "Santa Fe",
         "state": "New Mexico",
-        "p_season": 0.23,
+        "p_season": 0.238,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 74.9,
         "canal_km": 85.7
@@ -1920,7 +1920,7 @@
         "fips": "35051",
         "county": "Sierra",
         "state": "New Mexico",
-        "p_season": 0.098,
+        "p_season": 0.11,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 34.1,
         "canal_km": 67.6
@@ -1929,7 +1929,7 @@
         "fips": "35053",
         "county": "Socorro",
         "state": "New Mexico",
-        "p_season": 0.136,
+        "p_season": 0.13,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 247.1,
         "canal_km": 516.1
@@ -1938,7 +1938,7 @@
         "fips": "35055",
         "county": "Taos",
         "state": "New Mexico",
-        "p_season": 0.22,
+        "p_season": 0.241,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 138.3,
         "canal_km": 398.9
@@ -1956,7 +1956,7 @@
         "fips": "48043",
         "county": "Brewster",
         "state": "Texas",
-        "p_season": 0.158,
+        "p_season": 0.174,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 0.0,
         "canal_km": 0.0
@@ -1965,7 +1965,7 @@
         "fips": "48061",
         "county": "Cameron",
         "state": "Texas",
-        "p_season": 0.132,
+        "p_season": 0.128,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 5.3,
         "canal_km": 2749.6
@@ -1974,7 +1974,7 @@
         "fips": "48127",
         "county": "Dimmit",
         "state": "Texas",
-        "p_season": 0.281,
+        "p_season": 0.345,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 0.0,
         "canal_km": 1.0
@@ -1983,7 +1983,7 @@
         "fips": "48141",
         "county": "El Paso",
         "state": "Texas",
-        "p_season": 0.033,
+        "p_season": 0.034,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 188.2,
         "canal_km": 621.2
@@ -1992,7 +1992,7 @@
         "fips": "48215",
         "county": "Hidalgo",
         "state": "Texas",
-        "p_season": 0.218,
+        "p_season": 0.21,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 21.2,
         "canal_km": 2382.9
@@ -2001,7 +2001,7 @@
         "fips": "48229",
         "county": "Hudspeth",
         "state": "Texas",
-        "p_season": 0.142,
+        "p_season": 0.128,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 27.4,
         "canal_km": 301.4
@@ -2010,7 +2010,7 @@
         "fips": "48271",
         "county": "Kinney",
         "state": "Texas",
-        "p_season": 0.139,
+        "p_season": 0.14,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 0.0,
         "canal_km": 7.0
@@ -2019,7 +2019,7 @@
         "fips": "48323",
         "county": "Maverick",
         "state": "Texas",
-        "p_season": 0.205,
+        "p_season": 0.214,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 13.9,
         "canal_km": 339.7
@@ -2028,7 +2028,7 @@
         "fips": "48377",
         "county": "Presidio",
         "state": "Texas",
-        "p_season": 0.158,
+        "p_season": 0.174,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 14.6,
         "canal_km": 46.7
@@ -2037,7 +2037,7 @@
         "fips": "48427",
         "county": "Starr",
         "state": "Texas",
-        "p_season": 0.199,
+        "p_season": 0.193,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 0.0,
         "canal_km": 10.3
@@ -2046,7 +2046,7 @@
         "fips": "48465",
         "county": "Val Verde",
         "state": "Texas",
-        "p_season": 0.121,
+        "p_season": 0.129,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 5.1,
         "canal_km": 32.8
@@ -2055,7 +2055,7 @@
         "fips": "48489",
         "county": "Willacy",
         "state": "Texas",
-        "p_season": 0.173,
+        "p_season": 0.164,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 17.4,
         "canal_km": 904.2
@@ -2064,7 +2064,7 @@
         "fips": "48505",
         "county": "Zapata",
         "state": "Texas",
-        "p_season": 0.369,
+        "p_season": 0.362,
         "inspect_first_km": 0.0,
         "leaky_soil_km": 0.0,
         "canal_km": 11.5
@@ -2077,7 +2077,7 @@
         "state": "Colorado",
         "inspect_first_km": 28.6,
         "seepage_rate": 9.34,
-        "p_season": 0.645
+        "p_season": 0.656
       },
       {
         "name": "Farmers Union Canal",
@@ -2085,7 +2085,7 @@
         "state": "Colorado",
         "inspect_first_km": 28.0,
         "seepage_rate": 9.34,
-        "p_season": 0.645
+        "p_season": 0.656
       },
       {
         "name": "Gibson Ditch",
@@ -2093,7 +2093,7 @@
         "state": "Colorado",
         "inspect_first_km": 27.4,
         "seepage_rate": 9.34,
-        "p_season": 0.645
+        "p_season": 0.656
       },
       {
         "name": "Hooper Lateral",
@@ -2101,7 +2101,7 @@
         "state": "Colorado",
         "inspect_first_km": 26.5,
         "seepage_rate": 9.68,
-        "p_season": 0.31
+        "p_season": 0.349
       },
       {
         "name": "Lateral Fortyseven",
@@ -2109,7 +2109,7 @@
         "state": "Colorado",
         "inspect_first_km": 24.3,
         "seepage_rate": 9.34,
-        "p_season": 0.645
+        "p_season": 0.656
       },
       {
         "name": "Rio Grande Canal",
@@ -2117,7 +2117,7 @@
         "state": "Colorado",
         "inspect_first_km": 23.5,
         "seepage_rate": 9.65,
-        "p_season": 0.645
+        "p_season": 0.656
       },
       {
         "name": "Prairie Ditch",
@@ -2125,7 +2125,7 @@
         "state": "Colorado",
         "inspect_first_km": 20.9,
         "seepage_rate": 9.34,
-        "p_season": 0.31
+        "p_season": 0.349
       },
       {
         "name": "North Lateral",
@@ -2133,7 +2133,7 @@
         "state": "Colorado",
         "inspect_first_km": 20.7,
         "seepage_rate": 9.34,
-        "p_season": 0.645
+        "p_season": 0.656
       },
       {
         "name": "Mesa Ditch",
@@ -2141,7 +2141,7 @@
         "state": "Colorado",
         "inspect_first_km": 20.3,
         "seepage_rate": 8.46,
-        "p_season": 0.273
+        "p_season": 0.328
       },
       {
         "name": "Central Lateral",
@@ -2149,7 +2149,7 @@
         "state": "Colorado",
         "inspect_first_km": 19.1,
         "seepage_rate": 9.34,
-        "p_season": 0.31
+        "p_season": 0.349
       },
       {
         "name": "Trinchera Canal",
@@ -2157,7 +2157,7 @@
         "state": "Colorado",
         "inspect_first_km": 18.1,
         "seepage_rate": 9.04,
-        "p_season": 0.273
+        "p_season": 0.328
       },
       {
         "name": "Centennial Ditch",
@@ -2165,7 +2165,7 @@
         "state": "Colorado",
         "inspect_first_km": 17.1,
         "seepage_rate": 9.34,
-        "p_season": 0.31
+        "p_season": 0.349
       },
       {
         "name": "Indian Creek Ditch",
@@ -2173,7 +2173,7 @@
         "state": "Colorado",
         "inspect_first_km": 17.0,
         "seepage_rate": 8.98,
-        "p_season": 0.273
+        "p_season": 0.328
       },
       {
         "name": "Highline Canal",
@@ -2181,7 +2181,7 @@
         "state": "Colorado",
         "inspect_first_km": 16.9,
         "seepage_rate": 8.88,
-        "p_season": 0.273
+        "p_season": 0.328
       },
       {
         "name": "Excelsior Ditch",
@@ -2189,7 +2189,7 @@
         "state": "Colorado",
         "inspect_first_km": 16.1,
         "seepage_rate": 10.28,
-        "p_season": 0.31
+        "p_season": 0.349
       },
       {
         "name": "Streator Lateral",
@@ -2197,7 +2197,7 @@
         "state": "Colorado",
         "inspect_first_km": 12.7,
         "seepage_rate": 9.34,
-        "p_season": 0.31
+        "p_season": 0.349
       },
       {
         "name": "Alamosa Farm Lateral",
@@ -2205,7 +2205,7 @@
         "state": "Colorado",
         "inspect_first_km": 12.0,
         "seepage_rate": 9.97,
-        "p_season": 0.31
+        "p_season": 0.349
       },
       {
         "name": "Sanchez Canal",
@@ -2213,7 +2213,7 @@
         "state": "Colorado",
         "inspect_first_km": 11.8,
         "seepage_rate": 9.16,
-        "p_season": 0.273
+        "p_season": 0.328
       },
       {
         "name": "Loveland Lateral",
@@ -2221,7 +2221,7 @@
         "state": "Colorado",
         "inspect_first_km": 11.7,
         "seepage_rate": 9.34,
-        "p_season": 0.31
+        "p_season": 0.349
       },
       {
         "name": "Hiline Lateral",
@@ -2229,7 +2229,7 @@
         "state": "Colorado",
         "inspect_first_km": 11.4,
         "seepage_rate": 10.28,
-        "p_season": 0.31
+        "p_season": 0.349
       }
     ],
     "note": "An estimate of where leaks are LIKELY, not measured leaks. It assumes bare-earth canals: we do not know which canals are lined. Real seepage also depends on construction, silt and the water table. The levels change every week with the forecast. Use it to choose canals to inspect, not to claim water savings."
@@ -2518,11 +2518,36 @@
     "canal_km_in_districts": 5549.9,
     "treatable_km": 4808.0,
     "cost_to_treat_everything_usd": 1261947,
-    "sealed_km": 380.4,
-    "spent_usd": 99846,
-    "saved_af_low": 6690,
-    "saved_af_high": 20785,
+    "sealed_km": 379.9,
+    "spent_usd": 99723,
+    "saved_af_low": 6682,
+    "saved_af_high": 20763,
     "districts": [
+      {
+        "district": "Maverick County WCID 1",
+        "kind": "Water Control & Improvement District",
+        "counties": [
+          "Maverick"
+        ],
+        "p_season": 0.214,
+        "risk": "Watch",
+        "canal_km": 321.5,
+        "treatable_km": 257.0,
+        "leaky_soil_km": 13.9,
+        "sealed_km": 99.3,
+        "sealant_sqft": 6513677,
+        "sealant_usd": 26055,
+        "budget_share": 0.261,
+        "saved_af_low": 1926,
+        "saved_af_high": 5984,
+        "first_canals": [
+          "Lateral Twentytwo",
+          "Ditch Number Fifteen",
+          "Indio Creek",
+          "Mav Company",
+          "Lateral Twentyone"
+        ]
+      },
       {
         "district": "Delta Lake Irrigation District",
         "kind": "Irrigation District",
@@ -2530,7 +2555,7 @@
           "Hidalgo",
           "Willacy"
         ],
-        "p_season": 0.197,
+        "p_season": 0.189,
         "risk": "Watch",
         "canal_km": 628.2,
         "treatable_km": 616.1,
@@ -2544,31 +2569,12 @@
         "first_canals": []
       },
       {
-        "district": "Hidalgo County Irrigation District 1",
-        "kind": "Irrigation District",
-        "counties": [
-          "Hidalgo"
-        ],
-        "p_season": 0.218,
-        "risk": "Watch",
-        "canal_km": 157.7,
-        "treatable_km": 152.3,
-        "leaky_soil_km": 0.0,
-        "sealed_km": 74.5,
-        "sealant_sqft": 4891254,
-        "sealant_usd": 19565,
-        "budget_share": 0.196,
-        "saved_af_low": 1131,
-        "saved_af_high": 3514,
-        "first_canals": []
-      },
-      {
         "district": "Santa Cruz Irrigation District 15",
         "kind": "Irrigation District",
         "counties": [
           "Hidalgo"
         ],
-        "p_season": 0.218,
+        "p_season": 0.21,
         "risk": "Watch",
         "canal_km": 105.8,
         "treatable_km": 102.5,
@@ -2584,12 +2590,31 @@
         ]
       },
       {
+        "district": "Hidalgo County Irrigation District 1",
+        "kind": "Irrigation District",
+        "counties": [
+          "Hidalgo"
+        ],
+        "p_season": 0.21,
+        "risk": "Watch",
+        "canal_km": 157.7,
+        "treatable_km": 152.3,
+        "leaky_soil_km": 0.0,
+        "sealed_km": 42.7,
+        "sealant_sqft": 2802540,
+        "sealant_usd": 11210,
+        "budget_share": 0.112,
+        "saved_af_low": 648,
+        "saved_af_high": 2014,
+        "first_canals": []
+      },
+      {
         "district": "Engelman Irrigation District",
         "kind": "Irrigation District",
         "counties": [
           "Hidalgo"
         ],
-        "p_season": 0.218,
+        "p_season": 0.21,
         "risk": "Watch",
         "canal_km": 44.2,
         "treatable_km": 44.1,
@@ -2608,78 +2633,17 @@
         "counties": [
           "Hidalgo"
         ],
-        "p_season": 0.218,
+        "p_season": 0.21,
         "risk": "Watch",
         "canal_km": 113.7,
         "treatable_km": 110.6,
         "leaky_soil_km": 0.0,
-        "sealed_km": 29.2,
-        "sealant_sqft": 1913780,
-        "sealant_usd": 7655,
-        "budget_share": 0.077,
-        "saved_af_low": 443,
-        "saved_af_high": 1375,
-        "first_canals": []
-      },
-      {
-        "district": "Maverick County WCID 1",
-        "kind": "Water Control & Improvement District",
-        "counties": [
-          "Maverick"
-        ],
-        "p_season": 0.205,
-        "risk": "Watch",
-        "canal_km": 321.5,
-        "treatable_km": 257.0,
-        "leaky_soil_km": 13.9,
-        "sealed_km": 27.4,
-        "sealant_sqft": 1796990,
-        "sealant_usd": 7188,
-        "budget_share": 0.072,
-        "saved_af_low": 835,
-        "saved_af_high": 2595,
-        "first_canals": [
-          "Lateral Twentytwo",
-          "Ditch Number Fifteen"
-        ]
-      },
-      {
-        "district": "Hidalgo & Cameron Counties Irrigation District 9",
-        "kind": "Irrigation District",
-        "counties": [
-          "Cameron",
-          "Hidalgo"
-        ],
-        "p_season": 0.214,
-        "risk": "Watch",
-        "canal_km": 594.5,
-        "treatable_km": 554.2,
-        "leaky_soil_km": 3.3,
-        "sealed_km": 26.0,
-        "sealant_sqft": 1704987,
-        "sealant_usd": 6820,
-        "budget_share": 0.068,
-        "saved_af_low": 501,
-        "saved_af_high": 1557,
-        "first_canals": []
-      },
-      {
-        "district": "Hidalgo County Irrigation District 6",
-        "kind": "Irrigation District",
-        "counties": [
-          "Hidalgo"
-        ],
-        "p_season": 0.218,
-        "risk": "Watch",
-        "canal_km": 73.2,
-        "treatable_km": 69.6,
-        "leaky_soil_km": 0.0,
-        "sealed_km": 14.6,
-        "sealant_sqft": 957677,
-        "sealant_usd": 3831,
-        "budget_share": 0.038,
-        "saved_af_low": 221,
-        "saved_af_high": 688,
+        "sealed_km": 19.1,
+        "sealant_sqft": 1253215,
+        "sealant_usd": 5013,
+        "budget_share": 0.05,
+        "saved_af_low": 290,
+        "saved_af_high": 900,
         "first_canals": []
       },
       {
@@ -2688,7 +2652,7 @@
         "counties": [
           "Hidalgo"
         ],
-        "p_season": 0.218,
+        "p_season": 0.21,
         "risk": "Watch",
         "canal_km": 33.1,
         "treatable_km": 33.1,
@@ -2702,12 +2666,31 @@
         "first_canals": []
       },
       {
+        "district": "Hidalgo County Irrigation District 6",
+        "kind": "Irrigation District",
+        "counties": [
+          "Hidalgo"
+        ],
+        "p_season": 0.21,
+        "risk": "Watch",
+        "canal_km": 73.2,
+        "treatable_km": 69.6,
+        "leaky_soil_km": 0.0,
+        "sealed_km": 8.1,
+        "sealant_sqft": 530906,
+        "sealant_usd": 2124,
+        "budget_share": 0.021,
+        "saved_af_low": 123,
+        "saved_af_high": 381,
+        "first_canals": []
+      },
+      {
         "district": "Hidalgo County Irrigation District 5",
         "kind": "Irrigation District",
         "counties": [
           "Hidalgo"
         ],
-        "p_season": 0.218,
+        "p_season": 0.21,
         "risk": "Watch",
         "canal_km": 43.4,
         "treatable_km": 32.8,
@@ -2726,7 +2709,7 @@
         "counties": [
           "Hudspeth"
         ],
-        "p_season": 0.142,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 15.2,
         "treatable_km": 11.9,
@@ -2742,12 +2725,32 @@
         ]
       },
       {
+        "district": "Hidalgo & Cameron Counties Irrigation District 9",
+        "kind": "Irrigation District",
+        "counties": [
+          "Cameron",
+          "Hidalgo"
+        ],
+        "p_season": 0.206,
+        "risk": "Watch",
+        "canal_km": 594.5,
+        "treatable_km": 554.2,
+        "leaky_soil_km": 3.3,
+        "sealed_km": 3.4,
+        "sealant_sqft": 221916,
+        "sealant_usd": 888,
+        "budget_share": 0.009,
+        "saved_af_low": 158,
+        "saved_af_high": 491,
+        "first_canals": []
+      },
+      {
         "district": "Hidalgo County WCID 18",
         "kind": "Water Control & Improvement District",
         "counties": [
           "Hidalgo"
         ],
-        "p_season": 0.218,
+        "p_season": 0.21,
         "risk": "Watch",
         "canal_km": 5.8,
         "treatable_km": 5.0,
@@ -2761,31 +2764,12 @@
         "first_canals": []
       },
       {
-        "district": "Donna Irrigation District Hidalgo County 1",
-        "kind": "Irrigation District",
-        "counties": [
-          "Hidalgo"
-        ],
-        "p_season": 0.218,
-        "risk": "Watch",
-        "canal_km": 286.2,
-        "treatable_km": 259.7,
-        "leaky_soil_km": 0.0,
-        "sealed_km": 1.4,
-        "sealant_sqft": 91470,
-        "sealant_usd": 366,
-        "budget_share": 0.004,
-        "saved_af_low": 27,
-        "saved_af_high": 84,
-        "first_canals": []
-      },
-      {
         "district": "Hudspeth County Conservation & Reclamation District 1",
         "kind": "Water Improvement District",
         "counties": [
           "Hudspeth"
         ],
-        "p_season": 0.142,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 192.3,
         "treatable_km": 148.4,
@@ -2799,23 +2783,22 @@
         "first_canals": []
       },
       {
-        "district": "Valley Acres Irrigation District",
+        "district": "Donna Irrigation District Hidalgo County 1",
         "kind": "Irrigation District",
         "counties": [
-          "Cameron",
           "Hidalgo"
         ],
-        "p_season": 0.203,
+        "p_season": 0.21,
         "risk": "Watch",
-        "canal_km": 62.7,
-        "treatable_km": 62.7,
+        "canal_km": 286.2,
+        "treatable_km": 259.7,
         "leaky_soil_km": 0.0,
-        "sealed_km": 0.7,
-        "sealant_sqft": 47178,
-        "sealant_usd": 189,
+        "sealed_km": 0.8,
+        "sealant_sqft": 50459,
+        "sealant_usd": 202,
         "budget_share": 0.002,
-        "saved_af_low": 11,
-        "saved_af_high": 34,
+        "saved_af_low": 18,
+        "saved_af_high": 54,
         "first_canals": []
       },
       {
@@ -2824,7 +2807,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 155.6,
         "treatable_km": 111.2,
@@ -2843,7 +2826,7 @@
         "counties": [
           "Hidalgo"
         ],
-        "p_season": 0.218,
+        "p_season": 0.21,
         "risk": "Watch",
         "canal_km": 333.0,
         "treatable_km": 270.0,
@@ -2862,10 +2845,30 @@
         "counties": [
           "Hidalgo"
         ],
-        "p_season": 0.218,
+        "p_season": 0.21,
         "risk": "Watch",
         "canal_km": 14.2,
         "treatable_km": 7.1,
+        "leaky_soil_km": 0.0,
+        "sealed_km": 0.0,
+        "sealant_sqft": 0,
+        "sealant_usd": 0,
+        "budget_share": 0.0,
+        "saved_af_low": 0,
+        "saved_af_high": 0,
+        "first_canals": []
+      },
+      {
+        "district": "Valley Acres Irrigation District",
+        "kind": "Irrigation District",
+        "counties": [
+          "Cameron",
+          "Hidalgo"
+        ],
+        "p_season": 0.196,
+        "risk": "Watch",
+        "canal_km": 62.7,
+        "treatable_km": 62.7,
         "leaky_soil_km": 0.0,
         "sealed_km": 0.0,
         "sealant_sqft": 0,
@@ -2881,7 +2884,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 84.0,
         "treatable_km": 55.2,
@@ -2901,7 +2904,7 @@
           "Cameron",
           "Willacy"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 760.1,
         "treatable_km": 672.5,
@@ -2920,7 +2923,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 303.2,
         "treatable_km": 228.1,
@@ -2939,7 +2942,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 10.9,
         "treatable_km": 7.3,
@@ -2958,7 +2961,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 81.2,
         "treatable_km": 81.0,
@@ -2977,7 +2980,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 228.6,
         "treatable_km": 215.8,
@@ -2996,7 +2999,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 211.2,
         "treatable_km": 201.9,
@@ -3015,7 +3018,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 50.5,
         "treatable_km": 43.4,
@@ -3034,7 +3037,7 @@
         "counties": [
           "Cameron"
         ],
-        "p_season": 0.132,
+        "p_season": 0.128,
         "risk": "Watch",
         "canal_km": 47.4,
         "treatable_km": 39.7,
@@ -3053,7 +3056,7 @@
         "counties": [
           "El Paso"
         ],
-        "p_season": 0.033,
+        "p_season": 0.034,
         "risk": "Low",
         "canal_km": 5.7,
         "treatable_km": 5.2,
@@ -3072,7 +3075,7 @@
         "counties": [
           "El Paso"
         ],
-        "p_season": 0.033,
+        "p_season": 0.034,
         "risk": "Low",
         "canal_km": 68.4,
         "treatable_km": 31.1,
@@ -3091,7 +3094,7 @@
         "counties": [
           "El Paso"
         ],
-        "p_season": 0.033,
+        "p_season": 0.034,
         "risk": "Low",
         "canal_km": 518.0,
         "treatable_km": 378.5,
@@ -3111,9 +3114,9 @@
       "overall": {
         "ranked_km": 4808.0,
         "both_km": 36.6,
-        "only_forecast_km": 343.8,
+        "only_forecast_km": 343.3,
         "only_no_forecast_km": 344.1,
-        "rank_correlation": 0.728
+        "rank_correlation": 0.732
       },
       "districts": [
         {
@@ -3184,7 +3187,7 @@
           "district": "Donna Irrigation District Hidalgo County 1",
           "ranked_km": 259.7,
           "both_km": 0.8,
-          "only_forecast_km": 0.6,
+          "only_forecast_km": 0.0,
           "only_no_forecast_km": 0.0,
           "rank_correlation": 1.0
         },
@@ -3240,7 +3243,7 @@
           "district": "Hidalgo & Cameron Counties Irrigation District 9",
           "ranked_km": 554.2,
           "both_km": 3.4,
-          "only_forecast_km": 22.6,
+          "only_forecast_km": 0.0,
           "only_no_forecast_km": 0.0,
           "rank_correlation": 0.994
         },
@@ -3248,7 +3251,7 @@
           "district": "Hidalgo County Irrigation District 1",
           "ranked_km": 152.3,
           "both_km": 0.0,
-          "only_forecast_km": 74.5,
+          "only_forecast_km": 42.7,
           "only_no_forecast_km": 0.0,
           "rank_correlation": 1.0
         },
@@ -3280,7 +3283,7 @@
           "district": "Hidalgo County Irrigation District 6",
           "ranked_km": 69.6,
           "both_km": 0.0,
-          "only_forecast_km": 14.6,
+          "only_forecast_km": 8.1,
           "only_no_forecast_km": 0.0,
           "rank_correlation": 1.0
         },
@@ -3320,7 +3323,7 @@
           "district": "Maverick County WCID 1",
           "ranked_km": 257.0,
           "both_km": 13.9,
-          "only_forecast_km": 13.5,
+          "only_forecast_km": 85.3,
           "only_no_forecast_km": 0.0,
           "rank_correlation": 1.0
         },
@@ -3344,7 +3347,7 @@
           "district": "United Irrigation District",
           "ranked_km": 110.6,
           "both_km": 0.0,
-          "only_forecast_km": 29.2,
+          "only_forecast_km": 19.1,
           "only_no_forecast_km": 0.0,
           "rank_correlation": 1.0
         },
@@ -3352,7 +3355,7 @@
           "district": "Valley Acres Irrigation District",
           "ranked_km": 62.7,
           "both_km": 0.0,
-          "only_forecast_km": 0.7,
+          "only_forecast_km": 0.0,
           "only_no_forecast_km": 0.0,
           "rank_correlation": 0.947
         }
