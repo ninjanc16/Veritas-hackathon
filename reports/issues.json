@@ -1,36 +1,57 @@
 {
-  "generated_at": "2026-12-17T19:31:55+00:00",
+  "generated_at": "2026-12-18T19:23:08+00:00",
   "drought_week": "2026-12-15",
   "counts": {
     "Critical": 0,
-    "Important": 0,
+    "Important": 1,
     "Context": 2
   },
   "not_reached": [],
   "note": "Each issue comes from a fixed rule over public data (the rules are listed at the top of src/farmdrought/issues.py). Cut-offs for reservoirs and rain are our own choices. Sealing issues assume unlined canals. An issue is a prompt to check, not a finding.",
   "issues": [
     {
-      "severity": "Context",
-      "title": "No real rain forecast this week for 2 of 6 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Saguache, Colorado, Dimmit, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
-      "who": "Everyone planning water for the next week",
+      "severity": "Important",
+      "title": "Special Weather Statement: Sandoval, New Mexico, Socorro, New Mexico, Bernalillo, New Mexico, Valencia, New Mexico, Taos, New Mexico, Los Alamos, New Mexico, Santa Fe, New Mexico",
+      "detail": "Special Weather Statement issued December 18 at 3:19AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
       "where": [
-        "08109",
-        "48127"
+        "35043",
+        "35053",
+        "35001",
+        "35061",
+        "35055",
+        "35028",
+        "35049"
       ],
       "states": [
-        "Colorado",
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-18T03:19",
+      "rule": 8
+    },
+    {
+      "severity": "Context",
+      "title": "No real rain forecast this week for 2 of 6 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Dimmit, Texas, Webb, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "who": "Everyone planning water for the next week",
+      "where": [
+        "48127",
+        "48479"
+      ],
+      "states": [
         "Texas"
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-17T19:18",
+      "as_of": "2026-12-18T19:18",
       "rule": 9
     },
     {
       "severity": "Context",
       "title": "Live river flow in Big Bend",
-      "detail": "Rio Grande near Castolon: 17 cubic feet per second; Rio Grande at Rio Grande Village: 54 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
+      "detail": "Rio Grande near Castolon: 18 cubic feet per second; Rio Grande at Rio Grande Village: 56 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
       "who": "Water allocators",
       "where": [
         "48043"
@@ -40,7 +61,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-17T19:15",
+      "as_of": "2026-12-18T18:15",
       "rule": 10
     }
   ]
