@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T19:23:08+00:00",
+  "generated_at": "2026-12-19T18:58:36+00:00",
   "drought_week": "2026-12-15",
   "counts": {
-    "Critical": 0,
+    "Critical": 2,
     "Important": 1,
     "Context": 2
   },
@@ -10,9 +10,47 @@
   "note": "Each issue comes from a fixed rule over public data (the rules are listed at the top of src/farmdrought/issues.py). Cut-offs for reservoirs and rain are our own choices. Sealing issues assume unlined canals. An issue is a prompt to check, not a finding.",
   "issues": [
     {
+      "severity": "Critical",
+      "title": "High Wind Watch: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado",
+      "detail": "High Wind Watch issued December 19 at 10:17AM MST until December 21 at 11:00PM MST by NWS Pueblo CO Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08003",
+        "08023",
+        "08109"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-19T10:17",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
+      "title": "High Wind Watch: Rio Grande, Colorado, Saguache, Colorado, Alamosa, Colorado, Conejos, Colorado, Costilla, Colorado",
+      "detail": "High Wind Watch issued December 19 at 10:17AM MST until December 21 at 8:00PM MST by NWS Pueblo CO Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08105",
+        "08109",
+        "08003",
+        "08021",
+        "08023"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-19T10:17",
+      "rule": 3
+    },
+    {
       "severity": "Important",
       "title": "Special Weather Statement: Sandoval, New Mexico, Socorro, New Mexico, Bernalillo, New Mexico, Valencia, New Mexico, Taos, New Mexico, Los Alamos, New Mexico, Santa Fe, New Mexico",
-      "detail": "Special Weather Statement issued December 18 at 3:19AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "detail": "Special Weather Statement issued December 19 at 2:56AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35043",
@@ -28,7 +66,7 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-18T03:19",
+      "as_of": "2026-12-19T02:56",
       "rule": 8
     },
     {
@@ -45,13 +83,13 @@
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-18T19:18",
+      "as_of": "2026-12-19T18:55",
       "rule": 9
     },
     {
       "severity": "Context",
       "title": "Live river flow in Big Bend",
-      "detail": "Rio Grande near Castolon: 18 cubic feet per second; Rio Grande at Rio Grande Village: 56 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
+      "detail": "Rio Grande near Castolon: 17 cubic feet per second; Rio Grande at Rio Grande Village: 54 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
       "who": "Water allocators",
       "where": [
         "48043"
@@ -61,7 +99,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-18T18:15",
+      "as_of": "2026-12-19T18:15",
       "rule": 10
     }
   ]
