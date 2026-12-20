@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T18:58:36+00:00",
+  "generated_at": "2026-12-20T18:58:36+00:00",
   "drought_week": "2026-12-15",
   "counts": {
-    "Critical": 2,
-    "Important": 1,
+    "Critical": 5,
+    "Important": 4,
     "Context": 2
   },
   "not_reached": [],
@@ -11,8 +11,24 @@
   "issues": [
     {
       "severity": "Critical",
-      "title": "High Wind Watch: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado",
-      "detail": "High Wind Watch issued December 19 at 10:17AM MST until December 21 at 11:00PM MST by NWS Pueblo CO Weather service severity: Severe.",
+      "title": "Extreme Cold Watch: Sierra, New Mexico",
+      "detail": "Extreme Cold Watch issued December 20 at 10:41AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35051"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-20T10:41",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
+      "title": "High Wind Warning: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado",
+      "detail": "High Wind Warning issued December 20 at 9:55AM MST until December 22 at 12:00AM MST by NWS Pueblo CO Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08003",
@@ -24,13 +40,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-19T10:17",
+      "as_of": "2026-12-20T09:55",
       "rule": 3
     },
     {
       "severity": "Critical",
-      "title": "High Wind Watch: Rio Grande, Colorado, Saguache, Colorado, Alamosa, Colorado, Conejos, Colorado, Costilla, Colorado",
-      "detail": "High Wind Watch issued December 19 at 10:17AM MST until December 21 at 8:00PM MST by NWS Pueblo CO Weather service severity: Severe.",
+      "title": "High Wind Warning: Rio Grande, Colorado, Saguache, Colorado, Alamosa, Colorado, Conejos, Colorado, Costilla, Colorado",
+      "detail": "High Wind Warning issued December 20 at 9:55AM MST until December 21 at 8:00PM MST by NWS Pueblo CO Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08105",
@@ -44,13 +60,47 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-19T10:17",
+      "as_of": "2026-12-20T09:55",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
+      "title": "High Wind Watch: Presidio, Texas, Brewster, Texas",
+      "detail": "High Wind Watch issued December 20 at 11:00AM MST until December 23 at 6:00PM MST by NWS Midland/Odessa TX Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "48377",
+        "48043"
+      ],
+      "states": [
+        "Texas"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-20T11:00",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
+      "title": "High Wind Watch: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
+      "detail": "High Wind Watch issued December 20 at 10:41AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35051",
+        "35013"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-20T10:41",
       "rule": 3
     },
     {
       "severity": "Important",
       "title": "Special Weather Statement: Sandoval, New Mexico, Socorro, New Mexico, Bernalillo, New Mexico, Valencia, New Mexico, Taos, New Mexico, Los Alamos, New Mexico, Santa Fe, New Mexico",
-      "detail": "Special Weather Statement issued December 19 at 2:56AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "detail": "Special Weather Statement issued December 20 at 6:55AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35043",
@@ -66,24 +116,76 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-19T02:56",
+      "as_of": "2026-12-20T06:55",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Conejos, Colorado, Mineral, Colorado, Rio Grande, Colorado",
+      "detail": "Winter Weather Advisory issued December 20 at 6:27AM MST until December 22 at 5:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08021",
+        "08079",
+        "08105"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-20T06:27",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Hinsdale, Colorado, San Juan, Colorado",
+      "detail": "Winter Weather Advisory issued December 20 at 11:33AM MST until December 22 at 5:00PM MST by NWS Grand Junction CO Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08053",
+        "08111"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-20T11:33",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Saguache, Colorado",
+      "detail": "Winter Weather Advisory issued December 20 at 6:27AM MST until December 22 at 5:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08109"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-20T06:27",
       "rule": 8
     },
     {
       "severity": "Context",
-      "title": "No real rain forecast this week for 2 of 6 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Dimmit, Texas, Webb, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "title": "No real rain forecast this week for 3 of 6 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
       "who": "Everyone planning water for the next week",
       "where": [
         "48127",
-        "48479"
+        "48479",
+        "48505"
       ],
       "states": [
         "Texas"
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-19T18:55",
+      "as_of": "2026-12-20T18:56",
       "rule": 9
     },
     {
@@ -99,7 +201,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-19T18:15",
+      "as_of": "2026-12-20T18:15",
       "rule": 10
     }
   ]
