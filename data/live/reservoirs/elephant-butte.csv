@@ -20,7 +20,7 @@
 #     for more detailed explanations see http://waterdatafortexas.org/reservoirs/glossary
 # 
 # Estimated daily average data for Elephant Butte Lake
-#     generated: 2026-12-20T18:47:58.114216 UTC
+#     generated: 2026-12-21T22:18:34.098386 UTC
 #     url: http://www.waterdatafortexas.org/reservoirs/individual/elephant-butte.csv
 # 
 # Footnote:
@@ -40767,4 +40767,5 @@ date,water_level,surface_area,reservoir_storage,conservation_storage,percent_ful
 2026-12-17,4334.34,11790.68,407248,407248,20.5,1985900,0
 2026-12-18,4334.78,11912.52,412462,412462,20.8,1985900,0
 2026-12-19,4335.13,12009.45,416649,416649,21.0,1985900,0
-2026-12-20,4335.43,12092.53,420264,420264,21.2,1985900,0
+2026-12-20,4335.55,12125.76,421717,421717,21.2,1985900,0
+2026-12-21,4335.84,12206.07,425245,425245,21.4,1985900,0
