@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T22:19:15+00:00",
+  "generated_at": "2026-12-22T20:38:32+00:00",
   "drought_week": "2026-12-15",
   "counts": {
-    "Critical": 9,
-    "Important": 18,
+    "Critical": 7,
+    "Important": 25,
     "Context": 2
   },
   "not_reached": [],
@@ -11,8 +11,24 @@
   "issues": [
     {
       "severity": "Critical",
+      "title": "Extreme Cold Warning: Santa Fe, New Mexico",
+      "detail": "Extreme Cold Warning issued December 22 at 10:35AM MST until December 24 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35049"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T10:35",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
       "title": "Extreme Cold Warning: Sierra, New Mexico",
-      "detail": "Extreme Cold Warning issued December 21 at 10:17AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Severe.",
+      "detail": "Extreme Cold Warning issued December 22 at 11:43AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35051"
@@ -22,13 +38,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T11:43",
       "rule": 3
     },
     {
       "severity": "Critical",
       "title": "Extreme Cold Warning: Socorro, New Mexico",
-      "detail": "Extreme Cold Warning issued December 21 at 11:38AM MST until December 24 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Severe.",
+      "detail": "Extreme Cold Warning issued December 22 at 10:35AM MST until December 24 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35053"
@@ -38,47 +54,29 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T11:38",
+      "as_of": "2026-12-22T10:35",
       "rule": 3
     },
     {
       "severity": "Critical",
-      "title": "High Wind Warning: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado",
-      "detail": "High Wind Warning issued December 21 at 11:50AM MST until December 22 at 12:00AM MST by NWS Pueblo CO Weather service severity: Severe.",
+      "title": "High Wind Warning: Brewster, Texas",
+      "detail": "High Wind Warning issued December 22 at 2:32PM CST until December 23 at 1:00AM CST by NWS Midland/Odessa TX Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
-        "08003",
-        "08023",
-        "08109"
-      ],
-      "states": [
-        "Colorado"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T11:50",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "High Wind Warning: El Paso, Texas",
-      "detail": "High Wind Warning issued December 21 at 10:17AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48141"
+        "48043"
       ],
       "states": [
         "Texas"
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T14:32",
       "rule": 3
     },
     {
       "severity": "Critical",
       "title": "High Wind Warning: Presidio, Texas, Brewster, Texas",
-      "detail": "High Wind Warning issued December 21 at 12:30PM MST until December 23 at 12:00AM MST by NWS Midland/Odessa TX Weather service severity: Severe.",
+      "detail": "High Wind Warning issued December 22 at 2:32PM CST until December 23 at 1:00AM CST by NWS Midland/Odessa TX Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "48377",
@@ -89,13 +87,96 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T12:30",
+      "as_of": "2026-12-22T14:32",
       "rule": 3
     },
     {
       "severity": "Critical",
-      "title": "High Wind Warning: Rio Grande, Colorado, Saguache, Colorado, Alamosa, Colorado, Conejos, Colorado, Costilla, Colorado",
-      "detail": "High Wind Warning issued December 21 at 11:50AM MST until December 21 at 8:00PM MST by NWS Pueblo CO Weather service severity: Severe.",
+      "title": "Red Flag Warning: Webb, Texas",
+      "detail": "Red Flag Warning issued December 22 at 12:48PM CST until December 23 at 6:00PM CST by NWS Corpus Christi TX Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "48479"
+      ],
+      "states": [
+        "Texas"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T12:48",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
+      "title": "Winter Storm Warning: Santa Fe, New Mexico, Taos, New Mexico",
+      "detail": "Winter Storm Warning issued December 22 at 7:13AM MST until December 23 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35049",
+        "35055"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T07:13",
+      "rule": 3
+    },
+    {
+      "severity": "Important",
+      "title": "Blowing Dust Advisory: Presidio, Texas, Brewster, Texas",
+      "detail": "Blowing Dust Advisory issued December 22 at 2:32PM CST until December 22 at 8:00PM CST by NWS Midland/Odessa TX Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "48377",
+        "48043"
+      ],
+      "states": [
+        "Texas"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T14:32",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Cold Weather Advisory: Do\u00f1a Ana, New Mexico",
+      "detail": "Cold Weather Advisory issued December 22 at 11:43AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35013"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T11:43",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Cold Weather Advisory: El Paso, Texas, Hudspeth, Texas",
+      "detail": "Cold Weather Advisory issued December 22 at 11:43AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "48141",
+        "48229"
+      ],
+      "states": [
+        "Texas"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T11:43",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Cold Weather Advisory: Rio Grande, Colorado, Saguache, Colorado, Alamosa, Colorado, Conejos, Colorado, Costilla, Colorado",
+      "detail": "Cold Weather Advisory issued December 22 at 11:30AM MST until December 24 at 10:00AM MST by NWS Pueblo CO Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08105",
@@ -109,82 +190,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T11:50",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "High Wind Warning: Sierra, New Mexico",
-      "detail": "High Wind Warning issued December 21 at 10:17AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "35051"
-      ],
-      "states": [
-        "New Mexico"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "High Wind Warning: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
-      "detail": "High Wind Warning issued December 21 at 10:17AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "35051",
-        "35013"
-      ],
-      "states": [
-        "New Mexico"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "Winter Storm Warning: Santa Fe, New Mexico, Taos, New Mexico",
-      "detail": "Winter Storm Warning issued December 21 at 12:17PM MST until December 23 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "35049",
-        "35055"
-      ],
-      "states": [
-        "New Mexico"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T12:17",
-      "rule": 3
-    },
-    {
-      "severity": "Important",
-      "title": "Cold Weather Advisory: Do\u00f1a Ana, New Mexico, El Paso, Texas, Hudspeth, Texas",
-      "detail": "Cold Weather Advisory issued December 21 at 10:17AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "35013",
-        "48141",
-        "48229"
-      ],
-      "states": [
-        "New Mexico",
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T11:30",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Cold Weather Advisory: Sandoval, New Mexico, Socorro, New Mexico, Bernalillo, New Mexico, Valencia, New Mexico, Santa Fe, New Mexico",
-      "detail": "Cold Weather Advisory issued December 21 at 11:38AM MST until December 24 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "detail": "Cold Weather Advisory issued December 22 at 10:35AM MST until December 24 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35043",
@@ -198,13 +210,34 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T11:38",
+      "as_of": "2026-12-22T10:35",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Cold Weather Advisory: Sandoval, New Mexico, Taos, New Mexico, Los Alamos, New Mexico, Santa Fe, New Mexico, Bernalillo, New Mexico, Valencia, New Mexico",
+      "detail": "Cold Weather Advisory issued December 22 at 10:35AM MST until December 24 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35043",
+        "35055",
+        "35028",
+        "35049",
+        "35001",
+        "35061"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T10:35",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Cold Weather Advisory: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
-      "detail": "Cold Weather Advisory issued December 21 at 10:17AM MST until December 23 at 9:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "detail": "Cold Weather Advisory issued December 22 at 11:43AM MST until December 23 at 9:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35051",
@@ -215,13 +248,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T11:43",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Cold Weather Advisory: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
-      "detail": "Cold Weather Advisory issued December 21 at 10:17AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "detail": "Cold Weather Advisory issued December 22 at 11:43AM MST until December 23 at 9:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35051",
@@ -232,13 +265,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T11:43",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Cold Weather Advisory: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
-      "detail": "Cold Weather Advisory issued December 21 at 10:17AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "detail": "Cold Weather Advisory issued December 22 at 11:43AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35051",
@@ -249,13 +282,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T11:43",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Cold Weather Advisory: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
-      "detail": "Cold Weather Advisory issued December 21 at 10:17AM MST until December 23 at 9:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "detail": "Cold Weather Advisory issued December 22 at 11:43AM MST until December 24 at 8:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35051",
@@ -266,13 +299,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T11:43",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Wind Advisory: Brewster, Texas",
-      "detail": "Wind Advisory issued December 21 at 12:30PM MST until December 23 at 12:00AM MST by NWS Midland/Odessa TX Weather service severity: Moderate.",
+      "detail": "Wind Advisory issued December 22 at 2:32PM CST until December 23 at 1:00AM CST by NWS Midland/Odessa TX Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "48043"
@@ -282,32 +315,29 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T12:30",
+      "as_of": "2026-12-22T14:32",
       "rule": 8
     },
     {
       "severity": "Important",
-      "title": "Wind Advisory: Do\u00f1a Ana, New Mexico, El Paso, Texas, Hudspeth, Texas",
-      "detail": "Wind Advisory issued December 21 at 10:17AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "title": "Wind Advisory: El Paso, Texas",
+      "detail": "Wind Advisory issued December 22 at 11:43AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
-        "35013",
-        "48141",
-        "48229"
+        "48141"
       ],
       "states": [
-        "New Mexico",
         "Texas"
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T11:43",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Wind Advisory: El Paso, Texas, Hudspeth, Texas",
-      "detail": "Wind Advisory issued December 21 at 10:17AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "detail": "Wind Advisory issued December 22 at 11:43AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "48141",
@@ -318,13 +348,30 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
+      "as_of": "2026-12-22T11:43",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Wind Advisory: El Paso, Texas, Hudspeth, Texas",
+      "detail": "Wind Advisory issued December 22 at 11:43AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "48141",
+        "48229"
+      ],
+      "states": [
+        "Texas"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T11:43",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Wind Advisory: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
-      "detail": "Wind Advisory issued December 21 at 10:17AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "detail": "Wind Advisory issued December 22 at 11:43AM MST until December 22 at 8:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35051",
@@ -335,30 +382,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:17",
-      "rule": 8
-    },
-    {
-      "severity": "Important",
-      "title": "Wind Advisory: Taos, New Mexico, Santa Fe, New Mexico",
-      "detail": "Wind Advisory issued December 21 at 11:38AM MST until December 21 at 6:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "35055",
-        "35049"
-      ],
-      "states": [
-        "New Mexico"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T11:38",
+      "as_of": "2026-12-22T11:43",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado",
-      "detail": "Winter Weather Advisory issued December 21 at 11:47AM MST until December 22 at 11:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 22 at 11:59AM MST until December 22 at 11:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08003",
@@ -370,13 +400,50 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T11:47",
+      "as_of": "2026-12-22T11:59",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Bernalillo, New Mexico, Sandoval, New Mexico, Santa Fe, New Mexico",
+      "detail": "Winter Weather Advisory issued December 22 at 7:13AM MST until December 22 at 2:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35001",
+        "35043",
+        "35049"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T07:13",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Bernalillo, New Mexico, Sandoval, New Mexico, Santa Fe, New Mexico, Valencia, New Mexico",
+      "detail": "Winter Weather Advisory issued December 22 at 7:13AM MST until December 22 at 2:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35001",
+        "35043",
+        "35049",
+        "35061"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T07:13",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Conejos, Colorado, Mineral, Colorado, Rio Grande, Colorado",
-      "detail": "Winter Weather Advisory issued December 21 at 11:47AM MST until December 22 at 5:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 22 at 11:59AM MST until December 22 at 5:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08021",
@@ -388,13 +455,33 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T11:47",
+      "as_of": "2026-12-22T11:59",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Conejos, Colorado, Mineral, Colorado, Rio Grande, Colorado, Alamosa, Colorado, Costilla, Colorado",
+      "detail": "Winter Weather Advisory issued December 22 at 11:59AM MST until December 22 at 11:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08021",
+        "08079",
+        "08105",
+        "08003",
+        "08023"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-22T11:59",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Hinsdale, Colorado, San Juan, Colorado",
-      "detail": "Winter Weather Advisory issued December 21 at 10:12AM MST until December 22 at 5:00PM MST by NWS Grand Junction CO Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 21 at 10:17PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08053",
@@ -405,13 +492,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:12",
+      "as_of": "2026-12-21T22:17",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Saguache, Colorado",
-      "detail": "Winter Weather Advisory issued December 21 at 11:47AM MST until December 22 at 5:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 22 at 11:59AM MST until December 22 at 5:00PM MST by NWS Pueblo CO Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08109"
@@ -421,13 +508,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T11:47",
+      "as_of": "2026-12-22T11:59",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Sandoval, New Mexico, Socorro, New Mexico",
-      "detail": "Winter Weather Advisory issued December 21 at 12:17PM MST until December 22 at 2:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 22 at 7:13AM MST until December 22 at 2:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35043",
@@ -438,13 +525,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T12:17",
+      "as_of": "2026-12-22T07:13",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Sierra, New Mexico",
-      "detail": "Winter Weather Advisory issued December 21 at 10:02AM MST until December 22 at 2:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 22 at 12:22PM MST until December 22 at 2:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35051"
@@ -454,13 +541,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T10:02",
+      "as_of": "2026-12-22T12:22",
       "rule": 8
     },
     {
       "severity": "Important",
       "title": "Winter Weather Advisory: Taos, New Mexico, Santa Fe, New Mexico",
-      "detail": "Winter Weather Advisory issued December 21 at 12:17PM MST until December 23 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued December 22 at 7:13AM MST until December 23 at 5:00PM MST by NWS Albuquerque NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35055",
@@ -471,31 +558,33 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-21T12:17",
+      "as_of": "2026-12-22T07:13",
       "rule": 8
     },
     {
       "severity": "Context",
-      "title": "No real rain forecast this week for 3 of 6 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "title": "No real rain forecast this week for 4 of 6 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Saguache, Colorado, Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
       "who": "Everyone planning water for the next week",
       "where": [
+        "08109",
         "48127",
         "48479",
         "48505"
       ],
       "states": [
+        "Colorado",
         "Texas"
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-21T22:15",
+      "as_of": "2026-12-22T20:30",
       "rule": 9
     },
     {
       "severity": "Context",
       "title": "Live river flow in Big Bend",
-      "detail": "Rio Grande near Castolon: 16 cubic feet per second; Rio Grande at Rio Grande Village: 56 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
+      "detail": "Rio Grande near Castolon: 16 cubic feet per second; Rio Grande at Rio Grande Village: 54 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
       "who": "Water allocators",
       "where": [
         "48043"
@@ -505,7 +594,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-21T22:00",
+      "as_of": "2026-12-22T20:15",
       "rule": 10
     }
   ]
