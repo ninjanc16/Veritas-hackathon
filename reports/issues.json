@@ -1,79 +1,14 @@
 {
-  "generated_at": "2026-12-24T20:25:36+00:00",
+  "generated_at": "2026-12-25T20:21:18+00:00",
   "drought_week": "2026-12-22",
   "counts": {
-    "Critical": 3,
-    "Important": 1,
+    "Critical": 0,
+    "Important": 0,
     "Context": 2
   },
   "not_reached": [],
   "note": "Each issue comes from a fixed rule over public data (the rules are listed at the top of src/farmdrought/issues.py). Cut-offs for reservoirs and rain are our own choices. Sealing issues assume unlined canals. An issue is a prompt to check, not a finding.",
   "issues": [
-    {
-      "severity": "Critical",
-      "title": "Freeze Warning: Zapata, Texas",
-      "detail": "Freeze Warning issued December 24 at 1:01PM CST until December 25 at 8:00AM CST by NWS Brownsville TX Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48505"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-24T13:01",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "Freeze Watch: Webb, Texas",
-      "detail": "Freeze Watch issued December 24 at 1:05PM CST until December 25 at 9:00AM CST by NWS Corpus Christi TX Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48479"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-24T13:05",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "Freeze Watch: Zapata, Texas",
-      "detail": "The Freeze Watch has been replaced. Please see the latest information from NWS Brownsville TX on this developing situation. Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48505"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-24T13:01",
-      "rule": 3
-    },
-    {
-      "severity": "Important",
-      "title": "Rip Current Statement: Willacy, Texas, Cameron, Texas",
-      "detail": "The Rip Current Statement has been cancelled. Weather service severity: Minor.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48489",
-        "48061"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-24T14:22",
-      "rule": 8
-    },
     {
       "severity": "Context",
       "title": "No real rain forecast this week for 7 of 7 Warning counties",
@@ -95,13 +30,13 @@
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-24T20:21",
+      "as_of": "2026-12-25T20:18",
       "rule": 9
     },
     {
       "severity": "Context",
       "title": "Live river flow in Big Bend",
-      "detail": "Rio Grande near Castolon: 14 cubic feet per second; Rio Grande at Rio Grande Village: 52 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
+      "detail": "Rio Grande near Castolon: 13 cubic feet per second; Rio Grande at Rio Grande Village: 52 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
       "who": "Water allocators",
       "where": [
         "48043"
@@ -111,7 +46,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-24T20:00",
+      "as_of": "2026-12-25T20:00",
       "rule": 10
     }
   ]
