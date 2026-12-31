@@ -20,8 +20,8 @@
 #     for more detailed explanations see http://waterdatafortexas.org/reservoirs/glossary
 # 
 # Estimated daily average data for Elephant Butte Lake
-#     generated: 2026-12-30T23:50:24.364231 UTC
-#     url: http://www.waterdatafortexas.org/reservoirs/individual/elephant-butte.csv
+#     generated: 2026-12-31T20:53:38.917379 UTC
+#     url: http://waterdatafortexas.org/reservoirs/individual/elephant-butte.csv
 # 
 # Footnote:
 #     
@@ -34,7 +34,7 @@
 #     
 # 
 # Elevation-Area-Capacity rating curve(s) used:
-#     http://www.waterdatafortexas.org/reservoirs/individual/elephant-butte/rating-curve/USBR/2019-11-01
+#     http://waterdatafortexas.org/reservoirs/individual/elephant-butte/rating-curve/USBR/2019-11-01
 # 
 # Conservation pool elevation(s) used:
 #     4405.587736 feet above NGVD29 -43.3  (Seasonal: April 1 to September 30)
@@ -40777,4 +40777,5 @@ date,water_level,surface_area,reservoir_storage,conservation_storage,percent_ful
 2026-12-27,4337.86,12710.84,450416,450416,22.7,1985900,0
 2026-12-28,4338.18,12788.11,454495,454495,22.9,1985900,0
 2026-12-29,4338.54,12873.32,459115,459115,23.1,1985900,0
-2026-12-30,4338.75,12923.02,461823,461823,23.3,1985900,0
+2026-12-30,4338.82,12939.59,462728,462728,23.3,1985900,0
+2026-12-31,4339.04,12991.66,465581,465581,23.4,1985900,0
