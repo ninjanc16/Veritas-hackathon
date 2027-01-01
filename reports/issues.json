@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T21:10:11+00:00",
+  "generated_at": "2027-01-01T21:32:00+00:00",
   "drought_week": "2026-12-29",
   "counts": {
-    "Critical": 4,
-    "Important": 14,
+    "Critical": 7,
+    "Important": 21,
     "Context": 2
   },
   "not_reached": [],
@@ -11,8 +11,8 @@
   "issues": [
     {
       "severity": "Critical",
-      "title": "High Wind Watch: Brewster, Texas, Presidio, Texas",
-      "detail": "High Wind Watch issued December 31 at 11:10AM MST until January 3 at 5:00AM MST by NWS Midland/Odessa TX Weather service severity: Severe.",
+      "title": "High Wind Warning: Brewster, Texas, Presidio, Texas",
+      "detail": "High Wind Warning issued January 1 at 9:26AM MST until January 3 at 5:00PM MST by NWS Midland/Odessa TX Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "48043",
@@ -23,13 +23,46 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-31T11:10",
+      "as_of": "2027-01-01T09:26",
       "rule": 3
     },
     {
       "severity": "Critical",
-      "title": "Winter Storm Watch: Conejos, Colorado, Mineral, Colorado, Rio Grande, Colorado",
-      "detail": "Winter Storm Watch issued December 31 at 7:39AM MST until January 3 at 8:00AM MST by NWS Pueblo CO Weather service severity: Severe.",
+      "title": "High Wind Warning: Sierra, New Mexico, Do\u00f1a Ana, New Mexico",
+      "detail": "High Wind Warning issued January 1 at 12:07PM MST until January 2 at 5:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35051",
+        "35013"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T12:07",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
+      "title": "High Wind Watch: Santa Fe, New Mexico",
+      "detail": "High Wind Watch issued January 1 at 9:20AM MST until January 3 at 6:00PM MST by NWS Albuquerque NM Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35049"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T09:20",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
+      "title": "Winter Storm Warning: Conejos, Colorado, Mineral, Colorado, Rio Grande, Colorado",
+      "detail": "Winter Storm Warning issued January 1 at 2:19PM MST until January 3 at 8:00AM MST by NWS Pueblo CO Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08021",
@@ -41,13 +74,13 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-31T07:39",
+      "as_of": "2027-01-01T14:19",
       "rule": 3
     },
     {
       "severity": "Critical",
-      "title": "Winter Storm Watch: Hinsdale, Colorado, San Juan, Colorado",
-      "detail": "Winter Storm Watch issued December 31 at 11:48AM MST until January 3 at 8:00AM MST by NWS Grand Junction CO Weather service severity: Severe.",
+      "title": "Winter Storm Warning: Hinsdale, Colorado, San Juan, Colorado",
+      "detail": "Winter Storm Warning issued January 1 at 11:27AM MST until January 3 at 8:00AM MST by NWS Grand Junction CO Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "08053",
@@ -58,13 +91,29 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-31T11:48",
+      "as_of": "2027-01-01T11:27",
       "rule": 3
     },
     {
       "severity": "Critical",
-      "title": "Winter Storm Watch: Taos, New Mexico",
-      "detail": "Winter Storm Watch issued December 31 at 9:44AM MST until January 3 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Severe.",
+      "title": "Winter Storm Warning: Socorro, New Mexico",
+      "detail": "Winter Storm Warning issued January 1 at 10:55AM MST until January 3 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Severe.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35053"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T10:55",
+      "rule": 3
+    },
+    {
+      "severity": "Critical",
+      "title": "Winter Storm Warning: Taos, New Mexico",
+      "detail": "Winter Storm Warning issued January 1 at 10:55AM MST until January 3 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Severe.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35055"
@@ -74,7 +123,7 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-31T09:44",
+      "as_of": "2027-01-01T10:55",
       "rule": 3
     },
     {
@@ -289,8 +338,133 @@
     },
     {
       "severity": "Important",
+      "title": "Avalanche Watch: Hinsdale, Colorado, San Juan, Colorado, Conejos, Colorado, Mineral, Colorado, Rio Grande, Colorado",
+      "detail": "Avalanche Watch issued December 31 at 6:05PM MST by NWS Denver CO Weather service severity: Unknown.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08053",
+        "08111",
+        "08021",
+        "08079",
+        "08105"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2026-12-31T18:05",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Wind Advisory: Presidio, Texas, Brewster, Texas",
+      "detail": "Wind Advisory issued January 1 at 9:26AM MST until January 3 at 5:00PM MST by NWS Midland/Odessa TX Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "48377",
+        "48043"
+      ],
+      "states": [
+        "Texas"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T09:26",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Wind Advisory: Sierra, New Mexico, El Paso, Texas",
+      "detail": "Wind Advisory issued January 1 at 12:07PM MST until January 2 at 5:00PM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35051",
+        "48141"
+      ],
+      "states": [
+        "New Mexico",
+        "Texas"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T12:07",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Hinsdale, Colorado",
+      "detail": "Winter Weather Advisory issued January 1 at 11:27AM MST until January 3 at 8:00AM MST by NWS Grand Junction CO Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08053"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T11:27",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Los Alamos, New Mexico, Sandoval, New Mexico, Taos, New Mexico, Santa Fe, New Mexico",
+      "detail": "Winter Weather Advisory issued January 1 at 10:55AM MST until January 3 at 8:00AM MST by NWS Albuquerque NM Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "35028",
+        "35043",
+        "35055",
+        "35049"
+      ],
+      "states": [
+        "New Mexico"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T10:55",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Mineral, Colorado, Rio Grande, Colorado, Saguache, Colorado, Conejos, Colorado",
+      "detail": "Winter Weather Advisory issued January 1 at 2:19PM MST until January 3 at 8:00AM MST by NWS Pueblo CO Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08079",
+        "08105",
+        "08109",
+        "08021"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T14:19",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
+      "title": "Winter Weather Advisory: Saguache, Colorado",
+      "detail": "Winter Weather Advisory issued January 1 at 2:19PM MST until January 3 at 11:00AM MST by NWS Pueblo CO Weather service severity: Moderate.",
+      "who": "County officials and anyone working outdoors",
+      "where": [
+        "08109"
+      ],
+      "states": [
+        "Colorado"
+      ],
+      "district": "",
+      "source": "National Weather Service, active alerts",
+      "as_of": "2027-01-01T14:19",
+      "rule": 8
+    },
+    {
+      "severity": "Important",
       "title": "Winter Weather Advisory: Sierra, New Mexico",
-      "detail": "Winter Weather Advisory issued December 31 at 12:51PM MST until January 3 at 12:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
+      "detail": "Winter Weather Advisory issued January 1 at 12:09PM MST until January 3 at 5:00AM MST by NWS El Paso Tx/Santa Teresa NM Weather service severity: Moderate.",
       "who": "County officials and anyone working outdoors",
       "where": [
         "35051"
@@ -300,17 +474,18 @@
       ],
       "district": "",
       "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-31T12:51",
+      "as_of": "2027-01-01T12:09",
       "rule": 8
     },
     {
       "severity": "Context",
-      "title": "No real rain forecast this week for 7 of 10 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Saguache, Colorado, Dimmit, Texas, Hidalgo, Texas, Starr, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "title": "No real rain forecast this week for 8 of 10 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Saguache, Colorado, Santa Fe, New Mexico, Dimmit, Texas, Hidalgo, Texas, Starr, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
       "who": "Everyone planning water for the next week",
       "where": [
         "08003",
         "08109",
+        "35049",
         "48127",
         "48215",
         "48427",
@@ -319,17 +494,18 @@
       ],
       "states": [
         "Colorado",
+        "New Mexico",
         "Texas"
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-31T21:00",
+      "as_of": "2027-01-01T21:18",
       "rule": 9
     },
     {
       "severity": "Context",
       "title": "Live river flow in Big Bend",
-      "detail": "Rio Grande near Castolon: 15 cubic feet per second; Rio Grande at Rio Grande Village: 50 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
+      "detail": "Rio Grande near Castolon: 16 cubic feet per second; Rio Grande at Rio Grande Village: 50 cubic feet per second. Both gauges are upstream of the canal districts. Flow near the districts is measured by the boundary commission, which has no open data service.",
       "who": "Water allocators",
       "where": [
         "48043"
@@ -339,7 +515,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-31T20:15",
+      "as_of": "2027-01-01T21:15",
       "rule": 10
     }
   ]

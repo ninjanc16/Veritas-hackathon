@@ -1,10 +1,10 @@
 {
-  "refreshed_at": "2026-12-31T21:07:58+00:00",
+  "refreshed_at": "2027-01-01T21:30:48+00:00",
   "sources": {
     "drought_monitor": {
       "updates": "weekly",
       "newest": "2026-12-29",
-      "changed": true,
+      "changed": false,
       "ok": true
     },
     "el_nino_index": {
@@ -15,20 +15,17 @@
     },
     "reservoirs": {
       "updates": "daily",
-      "newest": "2026-12-31",
+      "newest": "2027-01-01",
       "changed": true,
       "ok": true
     },
     "county_weather": {
       "updates": "monthly",
-      "newest": "2026-10",
-      "changed": false,
+      "newest": "2026-11",
+      "changed": true,
       "ok": true
     }
   },
   "forecast_inputs_changed": true,
-  "outputs_rebuilt": true,
-  "quarter_m": {
-    "ok": true
-  }
+  "outputs_rebuilt": true
 }
